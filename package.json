@@ -1,0 +1,27 @@
+{
+  "name": "entelectuniversitycup2026-gititdone",
+  "version": "1.0.0",
+  "description": "Team Git It Done from Belgium Campus - our submission for the Entelect University Cup 2026.",
+  "main": "fileHandler.js",
+  "dependencies": {
+    "inherits": "^2.0.3",
+    "path": "^0.12.7",
+    "process": "^0.11.10",
+    "util": "^0.10.4"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Richo-Lab/EntelectUniversityCup2026-GitItDone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Richo-Lab/EntelectUniversityCup2026-GitItDone/issues"
+  },
+  "homepage": "https://github.com/Richo-Lab/EntelectUniversityCup2026-GitItDone#readme"
+}
