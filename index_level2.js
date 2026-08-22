@@ -1,0 +1,40 @@
+const fs = require('fs');
+const { solve, gameConfig } = require('./entelect_solver_level2');
+
+const rawData = JSON.parse(fs.readFileSync('2.txt', 'utf8'));
+
+gameConfig.total_ticks = rawData.run.total_ticks;
+gameConfig.starting_enteloot = rawData.run.starting_enteloot;
+gameConfig.starting_town = rawData.run.starting_town;
+
+gameConfig.towns = Object.entries(rawData.towns).map(([townName, data]) => ({
+  id: townName, 
+  name: townName, 
+  affinity: data.affinities.length > 0 ? data.affinities[0] : null,
+  produces: Object.keys(data.production.resources), // Extracts specific produced resources
+  trickle: { rate: data.enteloot.rate, amount: data.enteloot.amount }, 
+  itemRates: data["item-rates"]
+}));
+
+gameConfig.nodeTypes = {};
+gameConfig.nodes = Object.entries(rawData.nodes).map(([nodeId, data]) => {
+  gameConfig.nodeTypes[data.type] = { resource: data.resource, yieldPer2Ticks: data.yield };
+  return { id: nodeId, type: data.type, resource: data.resource };
+});
+
+gameConfig.edges = rawData.routes.map(route => ({
+  from: route.between[0], to: route.between[1], weight: route.weight, toll: route.toll || 0
+}));
+
+console.log("Starting Level 2 Planner...");
+const finalState = solve(gameConfig);
+
+const submissionPayload = {
+  actions: finalState.actions || []
+};
+fs.writeFileSync('submission_level2.txt', JSON.stringify(submissionPayload, null, 2));
+
+console.log('--- FINAL RESULTS ---');
+console.log(`Ticks used: ${finalState.tick} / ${rawData.run.total_ticks}`);
+console.log(`Infrastructure Score: ${finalState.score}`);
+console.log(`Total Score: ${finalState.finalScore()}`);
