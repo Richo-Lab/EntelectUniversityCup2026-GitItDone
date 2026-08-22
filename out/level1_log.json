@@ -1,0 +1,7432 @@
+[
+  {
+    "index": 0,
+    "type": "travel",
+    "valid": true,
+    "ticks": 6,
+    "tickBefore": 0,
+    "tickAfter": 6,
+    "enteloot_delta": 0,
+    "enteloot_after": 200,
+    "gained": {},
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 1,
+    "type": "travel",
+    "valid": true,
+    "ticks": 5,
+    "tickBefore": 6,
+    "tickAfter": 11,
+    "enteloot_delta": 0,
+    "enteloot_after": 200,
+    "gained": {},
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 2,
+    "type": "travel",
+    "valid": true,
+    "ticks": 4,
+    "tickBefore": 11,
+    "tickAfter": 15,
+    "enteloot_delta": 0,
+    "enteloot_after": 200,
+    "gained": {},
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 3,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 15,
+    "tickAfter": 17,
+    "enteloot_delta": 0,
+    "enteloot_after": 261,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 4,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 17,
+    "tickAfter": 19,
+    "enteloot_delta": 0,
+    "enteloot_after": 337,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 5,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 19,
+    "tickAfter": 21,
+    "enteloot_delta": 0,
+    "enteloot_after": 337,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 6,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 21,
+    "tickAfter": 23,
+    "enteloot_delta": 0,
+    "enteloot_after": 337,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 7,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 23,
+    "tickAfter": 25,
+    "enteloot_delta": 0,
+    "enteloot_after": 337,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 8,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 25,
+    "tickAfter": 27,
+    "enteloot_delta": 0,
+    "enteloot_after": 337,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 9,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 27,
+    "tickAfter": 29,
+    "enteloot_delta": 0,
+    "enteloot_after": 407,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 10,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 29,
+    "tickAfter": 31,
+    "enteloot_delta": 0,
+    "enteloot_after": 407,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 11,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 31,
+    "tickAfter": 33,
+    "enteloot_delta": 0,
+    "enteloot_after": 468,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 12,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 33,
+    "tickAfter": 35,
+    "enteloot_delta": 0,
+    "enteloot_after": 468,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 13,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 35,
+    "tickAfter": 37,
+    "enteloot_delta": 0,
+    "enteloot_after": 468,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 14,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 37,
+    "tickAfter": 39,
+    "enteloot_delta": 0,
+    "enteloot_after": 544,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 15,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 39,
+    "tickAfter": 41,
+    "enteloot_delta": 0,
+    "enteloot_after": 676,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 16,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 41,
+    "tickAfter": 43,
+    "enteloot_delta": 0,
+    "enteloot_after": 676,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 17,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 43,
+    "tickAfter": 45,
+    "enteloot_delta": 0,
+    "enteloot_after": 676,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 18,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 45,
+    "tickAfter": 47,
+    "enteloot_delta": 0,
+    "enteloot_after": 676,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 19,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 47,
+    "tickAfter": 49,
+    "enteloot_delta": 0,
+    "enteloot_after": 737,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 20,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 49,
+    "tickAfter": 51,
+    "enteloot_delta": 0,
+    "enteloot_after": 737,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 21,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 51,
+    "tickAfter": 53,
+    "enteloot_delta": 0,
+    "enteloot_after": 737,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 22,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 53,
+    "tickAfter": 55,
+    "enteloot_delta": 0,
+    "enteloot_after": 737,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 23,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 55,
+    "tickAfter": 57,
+    "enteloot_delta": 0,
+    "enteloot_after": 813,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 24,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 57,
+    "tickAfter": 59,
+    "enteloot_delta": 0,
+    "enteloot_after": 883,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 25,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 59,
+    "tickAfter": 61,
+    "enteloot_delta": 0,
+    "enteloot_after": 883,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 26,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 61,
+    "tickAfter": 63,
+    "enteloot_delta": 0,
+    "enteloot_after": 883,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 27,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 63,
+    "tickAfter": 65,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 28,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 65,
+    "tickAfter": 67,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 29,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 67,
+    "tickAfter": 69,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 30,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 69,
+    "tickAfter": 71,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 31,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 71,
+    "tickAfter": 73,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 32,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 73,
+    "tickAfter": 75,
+    "enteloot_delta": 0,
+    "enteloot_after": 944,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 33,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 75,
+    "tickAfter": 77,
+    "enteloot_delta": 0,
+    "enteloot_after": 1020,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 34,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 77,
+    "tickAfter": 79,
+    "enteloot_delta": 0,
+    "enteloot_after": 1020,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 35,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 79,
+    "tickAfter": 81,
+    "enteloot_delta": 0,
+    "enteloot_after": 1213,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 36,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 81,
+    "tickAfter": 83,
+    "enteloot_delta": 0,
+    "enteloot_after": 1213,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 37,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 83,
+    "tickAfter": 85,
+    "enteloot_delta": 0,
+    "enteloot_after": 1213,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 38,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 85,
+    "tickAfter": 87,
+    "enteloot_delta": 0,
+    "enteloot_after": 1283,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 39,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 87,
+    "tickAfter": 89,
+    "enteloot_delta": 0,
+    "enteloot_after": 1283,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 40,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 89,
+    "tickAfter": 91,
+    "enteloot_delta": 0,
+    "enteloot_after": 1283,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 41,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 91,
+    "tickAfter": 93,
+    "enteloot_delta": 0,
+    "enteloot_after": 1283,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 42,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 93,
+    "tickAfter": 95,
+    "enteloot_delta": 0,
+    "enteloot_after": 1359,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 43,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 95,
+    "tickAfter": 97,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 44,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 97,
+    "tickAfter": 99,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 45,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 99,
+    "tickAfter": 101,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 46,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 101,
+    "tickAfter": 103,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 47,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 103,
+    "tickAfter": 105,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 48,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 105,
+    "tickAfter": 107,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 49,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 107,
+    "tickAfter": 109,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 50,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 109,
+    "tickAfter": 111,
+    "enteloot_delta": 0,
+    "enteloot_after": 1420,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 51,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 111,
+    "tickAfter": 113,
+    "enteloot_delta": 0,
+    "enteloot_after": 1481,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 52,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 113,
+    "tickAfter": 115,
+    "enteloot_delta": 0,
+    "enteloot_after": 1557,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 53,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 115,
+    "tickAfter": 117,
+    "enteloot_delta": 0,
+    "enteloot_after": 1627,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 54,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 117,
+    "tickAfter": 119,
+    "enteloot_delta": 0,
+    "enteloot_after": 1627,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 55,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 119,
+    "tickAfter": 121,
+    "enteloot_delta": 0,
+    "enteloot_after": 1759,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 56,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 121,
+    "tickAfter": 123,
+    "enteloot_delta": 0,
+    "enteloot_after": 1759,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 57,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 123,
+    "tickAfter": 125,
+    "enteloot_delta": 0,
+    "enteloot_after": 1759,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 58,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 125,
+    "tickAfter": 127,
+    "enteloot_delta": 0,
+    "enteloot_after": 1759,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 59,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 127,
+    "tickAfter": 129,
+    "enteloot_delta": 0,
+    "enteloot_after": 1820,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 60,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 129,
+    "tickAfter": 131,
+    "enteloot_delta": 0,
+    "enteloot_after": 1820,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 61,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 131,
+    "tickAfter": 133,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 62,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 133,
+    "tickAfter": 135,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 63,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 135,
+    "tickAfter": 137,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 64,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 137,
+    "tickAfter": 139,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 65,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 139,
+    "tickAfter": 141,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 66,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 141,
+    "tickAfter": 143,
+    "enteloot_delta": 0,
+    "enteloot_after": 1896,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 67,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 143,
+    "tickAfter": 145,
+    "enteloot_delta": 0,
+    "enteloot_after": 2027,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 68,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 145,
+    "tickAfter": 147,
+    "enteloot_delta": 0,
+    "enteloot_after": 2027,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 69,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 147,
+    "tickAfter": 149,
+    "enteloot_delta": 0,
+    "enteloot_after": 2027,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 70,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 149,
+    "tickAfter": 151,
+    "enteloot_delta": 0,
+    "enteloot_after": 2027,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 71,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 151,
+    "tickAfter": 153,
+    "enteloot_delta": 0,
+    "enteloot_after": 2103,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 72,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 153,
+    "tickAfter": 155,
+    "enteloot_delta": 0,
+    "enteloot_after": 2103,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 73,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 155,
+    "tickAfter": 157,
+    "enteloot_delta": 0,
+    "enteloot_after": 2103,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 74,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 157,
+    "tickAfter": 159,
+    "enteloot_delta": 0,
+    "enteloot_after": 2103,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 75,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 159,
+    "tickAfter": 161,
+    "enteloot_delta": 0,
+    "enteloot_after": 2296,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 76,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 161,
+    "tickAfter": 163,
+    "enteloot_delta": 0,
+    "enteloot_after": 2296,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 77,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 163,
+    "tickAfter": 165,
+    "enteloot_delta": 0,
+    "enteloot_after": 2296,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 78,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 165,
+    "tickAfter": 167,
+    "enteloot_delta": 0,
+    "enteloot_after": 2296,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 79,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 167,
+    "tickAfter": 169,
+    "enteloot_delta": 0,
+    "enteloot_after": 2296,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 80,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 169,
+    "tickAfter": 171,
+    "enteloot_delta": 0,
+    "enteloot_after": 2372,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 81,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 171,
+    "tickAfter": 173,
+    "enteloot_delta": 0,
+    "enteloot_after": 2372,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 82,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 173,
+    "tickAfter": 175,
+    "enteloot_delta": 0,
+    "enteloot_after": 2442,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 83,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 175,
+    "tickAfter": 177,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 84,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 177,
+    "tickAfter": 179,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 85,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 179,
+    "tickAfter": 181,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 86,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 181,
+    "tickAfter": 183,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 87,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 183,
+    "tickAfter": 185,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 88,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 185,
+    "tickAfter": 187,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 89,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 187,
+    "tickAfter": 189,
+    "enteloot_delta": 0,
+    "enteloot_after": 2503,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 90,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 189,
+    "tickAfter": 191,
+    "enteloot_delta": 0,
+    "enteloot_after": 2579,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 91,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 191,
+    "tickAfter": 193,
+    "enteloot_delta": 0,
+    "enteloot_after": 2640,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 92,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 193,
+    "tickAfter": 195,
+    "enteloot_delta": 0,
+    "enteloot_after": 2640,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 93,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 195,
+    "tickAfter": 197,
+    "enteloot_delta": 0,
+    "enteloot_after": 2640,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 94,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 197,
+    "tickAfter": 199,
+    "enteloot_delta": 0,
+    "enteloot_after": 2640,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 95,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 199,
+    "tickAfter": 201,
+    "enteloot_delta": 0,
+    "enteloot_after": 2772,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 96,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 201,
+    "tickAfter": 203,
+    "enteloot_delta": 0,
+    "enteloot_after": 2842,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 97,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 203,
+    "tickAfter": 205,
+    "enteloot_delta": 0,
+    "enteloot_after": 2842,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 98,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 205,
+    "tickAfter": 207,
+    "enteloot_delta": 0,
+    "enteloot_after": 2842,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 99,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 207,
+    "tickAfter": 209,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 100,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 209,
+    "tickAfter": 211,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 101,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 211,
+    "tickAfter": 213,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 102,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 213,
+    "tickAfter": 215,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 103,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 215,
+    "tickAfter": 217,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 104,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 217,
+    "tickAfter": 219,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 105,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 219,
+    "tickAfter": 221,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 106,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 221,
+    "tickAfter": 223,
+    "enteloot_delta": 0,
+    "enteloot_after": 2979,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 107,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 223,
+    "tickAfter": 225,
+    "enteloot_delta": 0,
+    "enteloot_after": 3040,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 108,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 225,
+    "tickAfter": 227,
+    "enteloot_delta": 0,
+    "enteloot_after": 3040,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 109,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 227,
+    "tickAfter": 229,
+    "enteloot_delta": 0,
+    "enteloot_after": 3116,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 110,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 229,
+    "tickAfter": 231,
+    "enteloot_delta": 0,
+    "enteloot_after": 3116,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 111,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 231,
+    "tickAfter": 233,
+    "enteloot_delta": 0,
+    "enteloot_after": 3186,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 112,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 233,
+    "tickAfter": 235,
+    "enteloot_delta": 0,
+    "enteloot_after": 3186,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 113,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 235,
+    "tickAfter": 237,
+    "enteloot_delta": 0,
+    "enteloot_after": 3186,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 114,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 237,
+    "tickAfter": 239,
+    "enteloot_delta": 0,
+    "enteloot_after": 3186,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 115,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 239,
+    "tickAfter": 241,
+    "enteloot_delta": 0,
+    "enteloot_after": 3379,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 116,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 241,
+    "tickAfter": 243,
+    "enteloot_delta": 0,
+    "enteloot_after": 3379,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 117,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 243,
+    "tickAfter": 245,
+    "enteloot_delta": 0,
+    "enteloot_after": 3379,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 118,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 245,
+    "tickAfter": 247,
+    "enteloot_delta": 0,
+    "enteloot_after": 3455,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 119,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 247,
+    "tickAfter": 249,
+    "enteloot_delta": 0,
+    "enteloot_after": 3455,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 120,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 249,
+    "tickAfter": 251,
+    "enteloot_delta": 0,
+    "enteloot_after": 3455,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 121,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 251,
+    "tickAfter": 253,
+    "enteloot_delta": 0,
+    "enteloot_after": 3455,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 122,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 253,
+    "tickAfter": 255,
+    "enteloot_delta": 0,
+    "enteloot_after": 3455,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 123,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 255,
+    "tickAfter": 257,
+    "enteloot_delta": 0,
+    "enteloot_after": 3516,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 124,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 257,
+    "tickAfter": 259,
+    "enteloot_delta": 0,
+    "enteloot_after": 3516,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 125,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 259,
+    "tickAfter": 261,
+    "enteloot_delta": 0,
+    "enteloot_after": 3586,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 126,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 261,
+    "tickAfter": 263,
+    "enteloot_delta": 0,
+    "enteloot_after": 3586,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 127,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 263,
+    "tickAfter": 265,
+    "enteloot_delta": 0,
+    "enteloot_after": 3586,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 128,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 265,
+    "tickAfter": 267,
+    "enteloot_delta": 0,
+    "enteloot_after": 3662,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 129,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 267,
+    "tickAfter": 269,
+    "enteloot_delta": 0,
+    "enteloot_after": 3662,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 130,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 269,
+    "tickAfter": 271,
+    "enteloot_delta": 0,
+    "enteloot_after": 3662,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 131,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 271,
+    "tickAfter": 273,
+    "enteloot_delta": 0,
+    "enteloot_after": 3723,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 132,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 273,
+    "tickAfter": 275,
+    "enteloot_delta": 0,
+    "enteloot_after": 3723,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 133,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 275,
+    "tickAfter": 277,
+    "enteloot_delta": 0,
+    "enteloot_after": 3723,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 134,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 277,
+    "tickAfter": 279,
+    "enteloot_delta": 0,
+    "enteloot_after": 3723,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 135,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 279,
+    "tickAfter": 281,
+    "enteloot_delta": 0,
+    "enteloot_after": 3855,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 136,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 281,
+    "tickAfter": 283,
+    "enteloot_delta": 0,
+    "enteloot_after": 3855,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 137,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 283,
+    "tickAfter": 285,
+    "enteloot_delta": 0,
+    "enteloot_after": 3931,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 138,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 285,
+    "tickAfter": 287,
+    "enteloot_delta": 0,
+    "enteloot_after": 3931,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 139,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 287,
+    "tickAfter": 289,
+    "enteloot_delta": 0,
+    "enteloot_after": 3992,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 140,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 289,
+    "tickAfter": 291,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 141,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 291,
+    "tickAfter": 293,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 142,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 293,
+    "tickAfter": 295,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 143,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 295,
+    "tickAfter": 297,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 144,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 297,
+    "tickAfter": 299,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 145,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 299,
+    "tickAfter": 301,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 146,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 301,
+    "tickAfter": 303,
+    "enteloot_delta": 0,
+    "enteloot_after": 4062,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 147,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 303,
+    "tickAfter": 305,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 148,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 305,
+    "tickAfter": 307,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 149,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 307,
+    "tickAfter": 309,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 150,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 309,
+    "tickAfter": 311,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 151,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 311,
+    "tickAfter": 313,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 152,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 313,
+    "tickAfter": 315,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 153,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 315,
+    "tickAfter": 317,
+    "enteloot_delta": 0,
+    "enteloot_after": 4199,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 154,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 317,
+    "tickAfter": 319,
+    "enteloot_delta": 0,
+    "enteloot_after": 4269,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 155,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 319,
+    "tickAfter": 321,
+    "enteloot_delta": 0,
+    "enteloot_after": 4462,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 156,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 321,
+    "tickAfter": 323,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 157,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 323,
+    "tickAfter": 325,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 158,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 325,
+    "tickAfter": 327,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 159,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 327,
+    "tickAfter": 329,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 160,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 329,
+    "tickAfter": 331,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 161,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 331,
+    "tickAfter": 333,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 162,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 333,
+    "tickAfter": 335,
+    "enteloot_delta": 0,
+    "enteloot_after": 4538,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 163,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 335,
+    "tickAfter": 337,
+    "enteloot_delta": 0,
+    "enteloot_after": 4599,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 164,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 337,
+    "tickAfter": 339,
+    "enteloot_delta": 0,
+    "enteloot_after": 4599,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 165,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 339,
+    "tickAfter": 341,
+    "enteloot_delta": 0,
+    "enteloot_after": 4599,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 166,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 341,
+    "tickAfter": 343,
+    "enteloot_delta": 0,
+    "enteloot_after": 4675,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 167,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 343,
+    "tickAfter": 345,
+    "enteloot_delta": 0,
+    "enteloot_after": 4675,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 168,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 345,
+    "tickAfter": 347,
+    "enteloot_delta": 0,
+    "enteloot_after": 4675,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 169,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 347,
+    "tickAfter": 349,
+    "enteloot_delta": 0,
+    "enteloot_after": 4745,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 170,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 349,
+    "tickAfter": 351,
+    "enteloot_delta": 0,
+    "enteloot_after": 4745,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 171,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 351,
+    "tickAfter": 353,
+    "enteloot_delta": 0,
+    "enteloot_after": 4806,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 172,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 353,
+    "tickAfter": 355,
+    "enteloot_delta": 0,
+    "enteloot_after": 4806,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 173,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 355,
+    "tickAfter": 357,
+    "enteloot_delta": 0,
+    "enteloot_after": 4806,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 174,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 357,
+    "tickAfter": 359,
+    "enteloot_delta": 0,
+    "enteloot_after": 4806,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 175,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 359,
+    "tickAfter": 361,
+    "enteloot_delta": 0,
+    "enteloot_after": 5014,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 176,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 361,
+    "tickAfter": 363,
+    "enteloot_delta": 0,
+    "enteloot_after": 5014,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 177,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 363,
+    "tickAfter": 365,
+    "enteloot_delta": 0,
+    "enteloot_after": 5014,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 178,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 365,
+    "tickAfter": 367,
+    "enteloot_delta": 0,
+    "enteloot_after": 5014,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 179,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 367,
+    "tickAfter": 369,
+    "enteloot_delta": 0,
+    "enteloot_after": 5075,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 180,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 369,
+    "tickAfter": 371,
+    "enteloot_delta": 0,
+    "enteloot_after": 5075,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 181,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 371,
+    "tickAfter": 373,
+    "enteloot_delta": 0,
+    "enteloot_after": 5075,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 182,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 373,
+    "tickAfter": 375,
+    "enteloot_delta": 0,
+    "enteloot_after": 5075,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 183,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 375,
+    "tickAfter": 377,
+    "enteloot_delta": 0,
+    "enteloot_after": 5145,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 184,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 377,
+    "tickAfter": 379,
+    "enteloot_delta": 0,
+    "enteloot_after": 5145,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 185,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 379,
+    "tickAfter": 381,
+    "enteloot_delta": 0,
+    "enteloot_after": 5221,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 186,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 381,
+    "tickAfter": 383,
+    "enteloot_delta": 0,
+    "enteloot_after": 5221,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 187,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 383,
+    "tickAfter": 385,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 188,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 385,
+    "tickAfter": 387,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 189,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 387,
+    "tickAfter": 389,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 190,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 389,
+    "tickAfter": 391,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 191,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 391,
+    "tickAfter": 393,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 192,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 393,
+    "tickAfter": 395,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 193,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 395,
+    "tickAfter": 397,
+    "enteloot_delta": 0,
+    "enteloot_after": 5282,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 194,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 397,
+    "tickAfter": 399,
+    "enteloot_delta": 0,
+    "enteloot_after": 5358,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 195,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 399,
+    "tickAfter": 401,
+    "enteloot_delta": 0,
+    "enteloot_after": 5551,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 196,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 401,
+    "tickAfter": 403,
+    "enteloot_delta": 0,
+    "enteloot_after": 5551,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 197,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 403,
+    "tickAfter": 405,
+    "enteloot_delta": 0,
+    "enteloot_after": 5551,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 198,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 405,
+    "tickAfter": 407,
+    "enteloot_delta": 0,
+    "enteloot_after": 5621,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 199,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 407,
+    "tickAfter": 409,
+    "enteloot_delta": 0,
+    "enteloot_after": 5621,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 200,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 409,
+    "tickAfter": 411,
+    "enteloot_delta": 0,
+    "enteloot_after": 5621,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 201,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 411,
+    "tickAfter": 413,
+    "enteloot_delta": 0,
+    "enteloot_after": 5621,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 202,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 413,
+    "tickAfter": 415,
+    "enteloot_delta": 0,
+    "enteloot_after": 5621,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 203,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 415,
+    "tickAfter": 417,
+    "enteloot_delta": 0,
+    "enteloot_after": 5682,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 204,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 417,
+    "tickAfter": 419,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 205,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 419,
+    "tickAfter": 421,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 206,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 421,
+    "tickAfter": 423,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 207,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 423,
+    "tickAfter": 425,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 208,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 425,
+    "tickAfter": 427,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 209,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 427,
+    "tickAfter": 429,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 210,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 429,
+    "tickAfter": 431,
+    "enteloot_delta": 0,
+    "enteloot_after": 5758,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 211,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 431,
+    "tickAfter": 433,
+    "enteloot_delta": 0,
+    "enteloot_after": 5819,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 212,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 433,
+    "tickAfter": 435,
+    "enteloot_delta": 0,
+    "enteloot_after": 5889,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 213,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 435,
+    "tickAfter": 437,
+    "enteloot_delta": 0,
+    "enteloot_after": 5965,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 214,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 437,
+    "tickAfter": 439,
+    "enteloot_delta": 0,
+    "enteloot_after": 5965,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 215,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 439,
+    "tickAfter": 441,
+    "enteloot_delta": 0,
+    "enteloot_after": 6097,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 216,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 441,
+    "tickAfter": 443,
+    "enteloot_delta": 0,
+    "enteloot_after": 6097,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 217,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 443,
+    "tickAfter": 445,
+    "enteloot_delta": 0,
+    "enteloot_after": 6097,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 218,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 445,
+    "tickAfter": 447,
+    "enteloot_delta": 0,
+    "enteloot_after": 6097,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 219,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 447,
+    "tickAfter": 449,
+    "enteloot_delta": 0,
+    "enteloot_after": 6158,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 220,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 449,
+    "tickAfter": 451,
+    "enteloot_delta": 0,
+    "enteloot_after": 6158,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 221,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 451,
+    "tickAfter": 453,
+    "enteloot_delta": 0,
+    "enteloot_after": 6158,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 222,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 453,
+    "tickAfter": 455,
+    "enteloot_delta": 0,
+    "enteloot_after": 6158,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 223,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 455,
+    "tickAfter": 457,
+    "enteloot_delta": 0,
+    "enteloot_after": 6234,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 224,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 457,
+    "tickAfter": 459,
+    "enteloot_delta": 0,
+    "enteloot_after": 6234,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 225,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 459,
+    "tickAfter": 461,
+    "enteloot_delta": 0,
+    "enteloot_after": 6234,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 226,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 461,
+    "tickAfter": 463,
+    "enteloot_delta": 0,
+    "enteloot_after": 6234,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 227,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 463,
+    "tickAfter": 465,
+    "enteloot_delta": 0,
+    "enteloot_after": 6365,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 228,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 465,
+    "tickAfter": 467,
+    "enteloot_delta": 0,
+    "enteloot_after": 6365,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 229,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 467,
+    "tickAfter": 469,
+    "enteloot_delta": 0,
+    "enteloot_after": 6365,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 230,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 469,
+    "tickAfter": 471,
+    "enteloot_delta": 0,
+    "enteloot_after": 6365,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 231,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 471,
+    "tickAfter": 473,
+    "enteloot_delta": 0,
+    "enteloot_after": 6365,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 232,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 473,
+    "tickAfter": 475,
+    "enteloot_delta": 0,
+    "enteloot_after": 6441,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 233,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 475,
+    "tickAfter": 477,
+    "enteloot_delta": 0,
+    "enteloot_after": 6441,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 234,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 477,
+    "tickAfter": 479,
+    "enteloot_delta": 0,
+    "enteloot_after": 6441,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 235,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 479,
+    "tickAfter": 481,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 236,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 481,
+    "tickAfter": 483,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 237,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 483,
+    "tickAfter": 485,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 238,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 485,
+    "tickAfter": 487,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 239,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 487,
+    "tickAfter": 489,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 240,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 489,
+    "tickAfter": 491,
+    "enteloot_delta": 0,
+    "enteloot_after": 6634,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 241,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 491,
+    "tickAfter": 493,
+    "enteloot_delta": 0,
+    "enteloot_after": 6704,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 242,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 493,
+    "tickAfter": 495,
+    "enteloot_delta": 0,
+    "enteloot_after": 6780,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 243,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 495,
+    "tickAfter": 497,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 244,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 497,
+    "tickAfter": 499,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 245,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 499,
+    "tickAfter": 501,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 246,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 501,
+    "tickAfter": 503,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 247,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 503,
+    "tickAfter": 505,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 248,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 505,
+    "tickAfter": 507,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 249,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 507,
+    "tickAfter": 509,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 250,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 509,
+    "tickAfter": 511,
+    "enteloot_delta": 0,
+    "enteloot_after": 6841,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 251,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 511,
+    "tickAfter": 513,
+    "enteloot_delta": 0,
+    "enteloot_after": 6978,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 252,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 513,
+    "tickAfter": 515,
+    "enteloot_delta": 0,
+    "enteloot_after": 6978,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 253,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 515,
+    "tickAfter": 517,
+    "enteloot_delta": 0,
+    "enteloot_after": 6978,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 254,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 517,
+    "tickAfter": 519,
+    "enteloot_delta": 0,
+    "enteloot_after": 6978,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 255,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 519,
+    "tickAfter": 521,
+    "enteloot_delta": 0,
+    "enteloot_after": 7110,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 256,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 521,
+    "tickAfter": 523,
+    "enteloot_delta": 0,
+    "enteloot_after": 7180,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 257,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 523,
+    "tickAfter": 525,
+    "enteloot_delta": 0,
+    "enteloot_after": 7180,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 258,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 525,
+    "tickAfter": 527,
+    "enteloot_delta": 0,
+    "enteloot_after": 7180,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 259,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 527,
+    "tickAfter": 529,
+    "enteloot_delta": 0,
+    "enteloot_after": 7241,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 260,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 529,
+    "tickAfter": 531,
+    "enteloot_delta": 0,
+    "enteloot_after": 7241,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 261,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 531,
+    "tickAfter": 533,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 262,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 533,
+    "tickAfter": 535,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 263,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 535,
+    "tickAfter": 537,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 264,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 537,
+    "tickAfter": 539,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 265,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 539,
+    "tickAfter": 541,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 266,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 541,
+    "tickAfter": 543,
+    "enteloot_delta": 0,
+    "enteloot_after": 7317,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 267,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 543,
+    "tickAfter": 545,
+    "enteloot_delta": 0,
+    "enteloot_after": 7378,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 268,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 545,
+    "tickAfter": 547,
+    "enteloot_delta": 0,
+    "enteloot_after": 7378,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 269,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 547,
+    "tickAfter": 549,
+    "enteloot_delta": 0,
+    "enteloot_after": 7378,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 270,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 549,
+    "tickAfter": 551,
+    "enteloot_delta": 0,
+    "enteloot_after": 7524,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 271,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 551,
+    "tickAfter": 553,
+    "enteloot_delta": 0,
+    "enteloot_after": 7524,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 272,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 553,
+    "tickAfter": 555,
+    "enteloot_delta": 0,
+    "enteloot_after": 7524,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 273,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 555,
+    "tickAfter": 557,
+    "enteloot_delta": 0,
+    "enteloot_after": 7524,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 274,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 557,
+    "tickAfter": 559,
+    "enteloot_delta": 0,
+    "enteloot_after": 7524,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 275,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 559,
+    "tickAfter": 561,
+    "enteloot_delta": 0,
+    "enteloot_after": 7717,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 276,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 561,
+    "tickAfter": 563,
+    "enteloot_delta": 0,
+    "enteloot_after": 7717,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 277,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 563,
+    "tickAfter": 565,
+    "enteloot_delta": 0,
+    "enteloot_after": 7717,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 278,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 565,
+    "tickAfter": 567,
+    "enteloot_delta": 0,
+    "enteloot_after": 7717,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 279,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 567,
+    "tickAfter": 569,
+    "enteloot_delta": 0,
+    "enteloot_after": 7717,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 280,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 569,
+    "tickAfter": 571,
+    "enteloot_delta": 0,
+    "enteloot_after": 7793,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 281,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 571,
+    "tickAfter": 573,
+    "enteloot_delta": 0,
+    "enteloot_after": 7793,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 282,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 573,
+    "tickAfter": 575,
+    "enteloot_delta": 0,
+    "enteloot_after": 7793,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 283,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 575,
+    "tickAfter": 577,
+    "enteloot_delta": 0,
+    "enteloot_after": 7854,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 284,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 577,
+    "tickAfter": 579,
+    "enteloot_delta": 0,
+    "enteloot_after": 7854,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 285,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 579,
+    "tickAfter": 581,
+    "enteloot_delta": 0,
+    "enteloot_after": 7924,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 286,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 581,
+    "tickAfter": 583,
+    "enteloot_delta": 0,
+    "enteloot_after": 7924,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 287,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 583,
+    "tickAfter": 585,
+    "enteloot_delta": 0,
+    "enteloot_after": 7924,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 288,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 585,
+    "tickAfter": 587,
+    "enteloot_delta": 0,
+    "enteloot_after": 7924,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 289,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 587,
+    "tickAfter": 589,
+    "enteloot_delta": 0,
+    "enteloot_after": 8000,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 290,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 589,
+    "tickAfter": 591,
+    "enteloot_delta": 0,
+    "enteloot_after": 8000,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 291,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 591,
+    "tickAfter": 593,
+    "enteloot_delta": 0,
+    "enteloot_after": 8061,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 292,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 593,
+    "tickAfter": 595,
+    "enteloot_delta": 0,
+    "enteloot_after": 8061,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 293,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 595,
+    "tickAfter": 597,
+    "enteloot_delta": 0,
+    "enteloot_after": 8061,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 294,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 597,
+    "tickAfter": 599,
+    "enteloot_delta": 0,
+    "enteloot_after": 8061,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 295,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 599,
+    "tickAfter": 601,
+    "enteloot_delta": 0,
+    "enteloot_after": 8193,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 296,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 601,
+    "tickAfter": 603,
+    "enteloot_delta": 0,
+    "enteloot_after": 8193,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 297,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 603,
+    "tickAfter": 605,
+    "enteloot_delta": 0,
+    "enteloot_after": 8193,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 298,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 605,
+    "tickAfter": 607,
+    "enteloot_delta": 0,
+    "enteloot_after": 8193,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 299,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 607,
+    "tickAfter": 609,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 300,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 609,
+    "tickAfter": 611,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 301,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 611,
+    "tickAfter": 613,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 302,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 613,
+    "tickAfter": 615,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 303,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 615,
+    "tickAfter": 617,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 304,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 617,
+    "tickAfter": 619,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 305,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 619,
+    "tickAfter": 621,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 306,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 621,
+    "tickAfter": 623,
+    "enteloot_delta": 0,
+    "enteloot_after": 8400,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 307,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 623,
+    "tickAfter": 625,
+    "enteloot_delta": 0,
+    "enteloot_after": 8461,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 308,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 625,
+    "tickAfter": 627,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 309,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 627,
+    "tickAfter": 629,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 310,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 629,
+    "tickAfter": 631,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 311,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 631,
+    "tickAfter": 633,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 312,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 633,
+    "tickAfter": 635,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 313,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 635,
+    "tickAfter": 637,
+    "enteloot_delta": 0,
+    "enteloot_after": 8537,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 314,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 637,
+    "tickAfter": 639,
+    "enteloot_delta": 0,
+    "enteloot_after": 8607,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 315,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 639,
+    "tickAfter": 641,
+    "enteloot_delta": 0,
+    "enteloot_after": 8800,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 316,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 641,
+    "tickAfter": 643,
+    "enteloot_delta": 0,
+    "enteloot_after": 8800,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 317,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 643,
+    "tickAfter": 645,
+    "enteloot_delta": 0,
+    "enteloot_after": 8800,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 318,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 645,
+    "tickAfter": 647,
+    "enteloot_delta": 0,
+    "enteloot_after": 8876,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 319,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 647,
+    "tickAfter": 649,
+    "enteloot_delta": 0,
+    "enteloot_after": 8876,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 320,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 649,
+    "tickAfter": 651,
+    "enteloot_delta": 0,
+    "enteloot_after": 8876,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 321,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 651,
+    "tickAfter": 653,
+    "enteloot_delta": 0,
+    "enteloot_after": 8876,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 322,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 653,
+    "tickAfter": 655,
+    "enteloot_delta": 0,
+    "enteloot_after": 8876,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 323,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 655,
+    "tickAfter": 657,
+    "enteloot_delta": 0,
+    "enteloot_after": 8937,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 324,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 657,
+    "tickAfter": 659,
+    "enteloot_delta": 0,
+    "enteloot_after": 8937,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 325,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 659,
+    "tickAfter": 661,
+    "enteloot_delta": 0,
+    "enteloot_after": 8937,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 326,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 661,
+    "tickAfter": 663,
+    "enteloot_delta": 0,
+    "enteloot_after": 8937,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 327,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 663,
+    "tickAfter": 665,
+    "enteloot_delta": 0,
+    "enteloot_after": 9013,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 328,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 665,
+    "tickAfter": 667,
+    "enteloot_delta": 0,
+    "enteloot_after": 9083,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 329,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 667,
+    "tickAfter": 669,
+    "enteloot_delta": 0,
+    "enteloot_after": 9083,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 330,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 669,
+    "tickAfter": 671,
+    "enteloot_delta": 0,
+    "enteloot_after": 9083,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 331,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 671,
+    "tickAfter": 673,
+    "enteloot_delta": 0,
+    "enteloot_after": 9144,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 332,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 673,
+    "tickAfter": 675,
+    "enteloot_delta": 0,
+    "enteloot_after": 9144,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 333,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 675,
+    "tickAfter": 677,
+    "enteloot_delta": 0,
+    "enteloot_after": 9144,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 334,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 677,
+    "tickAfter": 679,
+    "enteloot_delta": 0,
+    "enteloot_after": 9144,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 335,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 679,
+    "tickAfter": 681,
+    "enteloot_delta": 0,
+    "enteloot_after": 9276,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 336,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 681,
+    "tickAfter": 683,
+    "enteloot_delta": 0,
+    "enteloot_after": 9276,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 337,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 683,
+    "tickAfter": 685,
+    "enteloot_delta": 0,
+    "enteloot_after": 9352,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 338,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 685,
+    "tickAfter": 687,
+    "enteloot_delta": 0,
+    "enteloot_after": 9352,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 339,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 687,
+    "tickAfter": 689,
+    "enteloot_delta": 0,
+    "enteloot_after": 9413,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 340,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 689,
+    "tickAfter": 691,
+    "enteloot_delta": 0,
+    "enteloot_after": 9413,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 341,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 691,
+    "tickAfter": 693,
+    "enteloot_delta": 0,
+    "enteloot_after": 9413,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 342,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 693,
+    "tickAfter": 695,
+    "enteloot_delta": 0,
+    "enteloot_after": 9413,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 343,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 695,
+    "tickAfter": 697,
+    "enteloot_delta": 0,
+    "enteloot_after": 9483,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 344,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 697,
+    "tickAfter": 699,
+    "enteloot_delta": 0,
+    "enteloot_after": 9483,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 345,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 699,
+    "tickAfter": 701,
+    "enteloot_delta": 0,
+    "enteloot_after": 9483,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 346,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 701,
+    "tickAfter": 703,
+    "enteloot_delta": 0,
+    "enteloot_after": 9559,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 347,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 703,
+    "tickAfter": 705,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 348,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 705,
+    "tickAfter": 707,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 349,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 707,
+    "tickAfter": 709,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 350,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 709,
+    "tickAfter": 711,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 351,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 711,
+    "tickAfter": 713,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 352,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 713,
+    "tickAfter": 715,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 353,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 715,
+    "tickAfter": 717,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 354,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 717,
+    "tickAfter": 719,
+    "enteloot_delta": 0,
+    "enteloot_after": 9620,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 355,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 719,
+    "tickAfter": 721,
+    "enteloot_delta": 0,
+    "enteloot_after": 9813,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 356,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 721,
+    "tickAfter": 723,
+    "enteloot_delta": 0,
+    "enteloot_after": 9889,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 357,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 723,
+    "tickAfter": 725,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 358,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 725,
+    "tickAfter": 727,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 359,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 727,
+    "tickAfter": 729,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 360,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 729,
+    "tickAfter": 731,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 361,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 731,
+    "tickAfter": 733,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 362,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 733,
+    "tickAfter": 735,
+    "enteloot_delta": 0,
+    "enteloot_after": 9959,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 363,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 735,
+    "tickAfter": 737,
+    "enteloot_delta": 0,
+    "enteloot_after": 10020,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 364,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 737,
+    "tickAfter": 739,
+    "enteloot_delta": 0,
+    "enteloot_after": 10020,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 365,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 739,
+    "tickAfter": 741,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 366,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 741,
+    "tickAfter": 743,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 367,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 743,
+    "tickAfter": 745,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 368,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 745,
+    "tickAfter": 747,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 369,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 747,
+    "tickAfter": 749,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 370,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 749,
+    "tickAfter": 751,
+    "enteloot_delta": 0,
+    "enteloot_after": 10096,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 371,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 751,
+    "tickAfter": 753,
+    "enteloot_delta": 0,
+    "enteloot_after": 10157,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 372,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 753,
+    "tickAfter": 755,
+    "enteloot_delta": 0,
+    "enteloot_after": 10227,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 373,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 755,
+    "tickAfter": 757,
+    "enteloot_delta": 0,
+    "enteloot_after": 10227,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 374,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 757,
+    "tickAfter": 759,
+    "enteloot_delta": 0,
+    "enteloot_after": 10227,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 375,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 759,
+    "tickAfter": 761,
+    "enteloot_delta": 0,
+    "enteloot_after": 10435,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 376,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 761,
+    "tickAfter": 763,
+    "enteloot_delta": 0,
+    "enteloot_after": 10435,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 377,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 763,
+    "tickAfter": 765,
+    "enteloot_delta": 0,
+    "enteloot_after": 10435,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 378,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 765,
+    "tickAfter": 767,
+    "enteloot_delta": 0,
+    "enteloot_after": 10435,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 379,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 767,
+    "tickAfter": 769,
+    "enteloot_delta": 0,
+    "enteloot_after": 10496,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 380,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 769,
+    "tickAfter": 771,
+    "enteloot_delta": 0,
+    "enteloot_after": 10496,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 381,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 771,
+    "tickAfter": 773,
+    "enteloot_delta": 0,
+    "enteloot_after": 10496,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 382,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 773,
+    "tickAfter": 775,
+    "enteloot_delta": 0,
+    "enteloot_after": 10496,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 383,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 775,
+    "tickAfter": 777,
+    "enteloot_delta": 0,
+    "enteloot_after": 10496,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 384,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 777,
+    "tickAfter": 779,
+    "enteloot_delta": 0,
+    "enteloot_after": 10572,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 385,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 779,
+    "tickAfter": 781,
+    "enteloot_delta": 0,
+    "enteloot_after": 10572,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 386,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 781,
+    "tickAfter": 783,
+    "enteloot_delta": 0,
+    "enteloot_after": 10642,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 387,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 783,
+    "tickAfter": 785,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 388,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 785,
+    "tickAfter": 787,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 389,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 787,
+    "tickAfter": 789,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 390,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 789,
+    "tickAfter": 791,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 391,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 791,
+    "tickAfter": 793,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 392,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 793,
+    "tickAfter": 795,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 393,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 795,
+    "tickAfter": 797,
+    "enteloot_delta": 0,
+    "enteloot_after": 10703,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 394,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 797,
+    "tickAfter": 799,
+    "enteloot_delta": 0,
+    "enteloot_after": 10779,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 395,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 799,
+    "tickAfter": 801,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 396,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 801,
+    "tickAfter": 803,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 397,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 803,
+    "tickAfter": 805,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 398,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 805,
+    "tickAfter": 807,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 399,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 807,
+    "tickAfter": 809,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 400,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 809,
+    "tickAfter": 811,
+    "enteloot_delta": 0,
+    "enteloot_after": 10972,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 401,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 811,
+    "tickAfter": 813,
+    "enteloot_delta": 0,
+    "enteloot_after": 11042,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 402,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 813,
+    "tickAfter": 815,
+    "enteloot_delta": 0,
+    "enteloot_after": 11042,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 403,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 815,
+    "tickAfter": 817,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 404,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 817,
+    "tickAfter": 819,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 405,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 819,
+    "tickAfter": 821,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 406,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 821,
+    "tickAfter": 823,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 407,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 823,
+    "tickAfter": 825,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 408,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 825,
+    "tickAfter": 827,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 409,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 827,
+    "tickAfter": 829,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 410,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 829,
+    "tickAfter": 831,
+    "enteloot_delta": 0,
+    "enteloot_after": 11179,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 411,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 831,
+    "tickAfter": 833,
+    "enteloot_delta": 0,
+    "enteloot_after": 11240,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 412,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 833,
+    "tickAfter": 835,
+    "enteloot_delta": 0,
+    "enteloot_after": 11240,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 413,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 835,
+    "tickAfter": 837,
+    "enteloot_delta": 0,
+    "enteloot_after": 11316,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 414,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 837,
+    "tickAfter": 839,
+    "enteloot_delta": 0,
+    "enteloot_after": 11316,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 415,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 839,
+    "tickAfter": 841,
+    "enteloot_delta": 0,
+    "enteloot_after": 11518,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 416,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 841,
+    "tickAfter": 843,
+    "enteloot_delta": 0,
+    "enteloot_after": 11518,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 417,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 843,
+    "tickAfter": 845,
+    "enteloot_delta": 0,
+    "enteloot_after": 11518,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 418,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 845,
+    "tickAfter": 847,
+    "enteloot_delta": 0,
+    "enteloot_after": 11518,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 419,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 847,
+    "tickAfter": 849,
+    "enteloot_delta": 0,
+    "enteloot_after": 11579,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 420,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 849,
+    "tickAfter": 851,
+    "enteloot_delta": 0,
+    "enteloot_after": 11579,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 421,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 851,
+    "tickAfter": 853,
+    "enteloot_delta": 0,
+    "enteloot_after": 11579,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 422,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 853,
+    "tickAfter": 855,
+    "enteloot_delta": 0,
+    "enteloot_after": 11655,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 423,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 855,
+    "tickAfter": 857,
+    "enteloot_delta": 0,
+    "enteloot_after": 11655,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 424,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 857,
+    "tickAfter": 859,
+    "enteloot_delta": 0,
+    "enteloot_after": 11655,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 425,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 859,
+    "tickAfter": 861,
+    "enteloot_delta": 0,
+    "enteloot_after": 11655,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 426,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 861,
+    "tickAfter": 863,
+    "enteloot_delta": 0,
+    "enteloot_after": 11655,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 427,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 863,
+    "tickAfter": 865,
+    "enteloot_delta": 0,
+    "enteloot_after": 11716,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 428,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 865,
+    "tickAfter": 867,
+    "enteloot_delta": 0,
+    "enteloot_after": 11716,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 429,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 867,
+    "tickAfter": 869,
+    "enteloot_delta": 0,
+    "enteloot_after": 11716,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 430,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 869,
+    "tickAfter": 871,
+    "enteloot_delta": 0,
+    "enteloot_after": 11786,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 431,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 871,
+    "tickAfter": 873,
+    "enteloot_delta": 0,
+    "enteloot_after": 11786,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 432,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 873,
+    "tickAfter": 875,
+    "enteloot_delta": 0,
+    "enteloot_after": 11862,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 433,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 875,
+    "tickAfter": 877,
+    "enteloot_delta": 0,
+    "enteloot_after": 11862,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 434,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 877,
+    "tickAfter": 879,
+    "enteloot_delta": 0,
+    "enteloot_after": 11862,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 435,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 879,
+    "tickAfter": 881,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 436,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 881,
+    "tickAfter": 883,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 437,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 883,
+    "tickAfter": 885,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 438,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 885,
+    "tickAfter": 887,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 439,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 887,
+    "tickAfter": 889,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 440,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 889,
+    "tickAfter": 891,
+    "enteloot_delta": 0,
+    "enteloot_after": 12055,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 441,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 891,
+    "tickAfter": 893,
+    "enteloot_delta": 0,
+    "enteloot_after": 12131,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 442,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 893,
+    "tickAfter": 895,
+    "enteloot_delta": 0,
+    "enteloot_after": 12131,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 443,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 895,
+    "tickAfter": 897,
+    "enteloot_delta": 0,
+    "enteloot_after": 12192,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 444,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 897,
+    "tickAfter": 899,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 445,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 899,
+    "tickAfter": 901,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 446,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 901,
+    "tickAfter": 903,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 447,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 903,
+    "tickAfter": 905,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 448,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 905,
+    "tickAfter": 907,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 449,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 907,
+    "tickAfter": 909,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 450,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 909,
+    "tickAfter": 911,
+    "enteloot_delta": 0,
+    "enteloot_after": 12262,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 451,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 911,
+    "tickAfter": 913,
+    "enteloot_delta": 0,
+    "enteloot_after": 12399,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 452,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 913,
+    "tickAfter": 915,
+    "enteloot_delta": 0,
+    "enteloot_after": 12399,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 453,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 915,
+    "tickAfter": 917,
+    "enteloot_delta": 0,
+    "enteloot_after": 12399,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 454,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 917,
+    "tickAfter": 919,
+    "enteloot_delta": 0,
+    "enteloot_after": 12399,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 455,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 919,
+    "tickAfter": 921,
+    "enteloot_delta": 0,
+    "enteloot_after": 12531,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 456,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 921,
+    "tickAfter": 923,
+    "enteloot_delta": 0,
+    "enteloot_after": 12531,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 457,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 923,
+    "tickAfter": 925,
+    "enteloot_delta": 0,
+    "enteloot_after": 12531,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 458,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 925,
+    "tickAfter": 927,
+    "enteloot_delta": 0,
+    "enteloot_after": 12531,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 459,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 927,
+    "tickAfter": 929,
+    "enteloot_delta": 0,
+    "enteloot_after": 12662,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 460,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 929,
+    "tickAfter": 931,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 461,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 931,
+    "tickAfter": 933,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 462,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 933,
+    "tickAfter": 935,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 463,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 935,
+    "tickAfter": 937,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 464,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 937,
+    "tickAfter": 939,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 465,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 939,
+    "tickAfter": 941,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 466,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 941,
+    "tickAfter": 943,
+    "enteloot_delta": 0,
+    "enteloot_after": 12738,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 467,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 943,
+    "tickAfter": 945,
+    "enteloot_delta": 0,
+    "enteloot_after": 12799,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 468,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 945,
+    "tickAfter": 947,
+    "enteloot_delta": 0,
+    "enteloot_after": 12799,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 469,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 947,
+    "tickAfter": 949,
+    "enteloot_delta": 0,
+    "enteloot_after": 12799,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 470,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 949,
+    "tickAfter": 951,
+    "enteloot_delta": 0,
+    "enteloot_after": 12875,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 471,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 951,
+    "tickAfter": 953,
+    "enteloot_delta": 0,
+    "enteloot_after": 12875,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 472,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 953,
+    "tickAfter": 955,
+    "enteloot_delta": 0,
+    "enteloot_after": 12875,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 473,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 955,
+    "tickAfter": 957,
+    "enteloot_delta": 0,
+    "enteloot_after": 12945,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 474,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 957,
+    "tickAfter": 959,
+    "enteloot_delta": 0,
+    "enteloot_after": 12945,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 475,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 959,
+    "tickAfter": 961,
+    "enteloot_delta": 0,
+    "enteloot_after": 13138,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 476,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 961,
+    "tickAfter": 963,
+    "enteloot_delta": 0,
+    "enteloot_after": 13138,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 477,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 963,
+    "tickAfter": 965,
+    "enteloot_delta": 0,
+    "enteloot_after": 13138,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 478,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 965,
+    "tickAfter": 967,
+    "enteloot_delta": 0,
+    "enteloot_after": 13138,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 479,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 967,
+    "tickAfter": 969,
+    "enteloot_delta": 0,
+    "enteloot_after": 13214,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 480,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 969,
+    "tickAfter": 971,
+    "enteloot_delta": 0,
+    "enteloot_after": 13214,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 481,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 971,
+    "tickAfter": 973,
+    "enteloot_delta": 0,
+    "enteloot_after": 13214,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 482,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 973,
+    "tickAfter": 975,
+    "enteloot_delta": 0,
+    "enteloot_after": 13214,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 483,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 975,
+    "tickAfter": 977,
+    "enteloot_delta": 0,
+    "enteloot_after": 13275,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 484,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 977,
+    "tickAfter": 979,
+    "enteloot_delta": 0,
+    "enteloot_after": 13275,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 485,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 979,
+    "tickAfter": 981,
+    "enteloot_delta": 0,
+    "enteloot_after": 13275,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 486,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 981,
+    "tickAfter": 983,
+    "enteloot_delta": 0,
+    "enteloot_after": 13275,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 487,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 983,
+    "tickAfter": 985,
+    "enteloot_delta": 0,
+    "enteloot_after": 13275,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 488,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 985,
+    "tickAfter": 987,
+    "enteloot_delta": 0,
+    "enteloot_after": 13345,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 489,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 987,
+    "tickAfter": 989,
+    "enteloot_delta": 0,
+    "enteloot_after": 13421,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 490,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 989,
+    "tickAfter": 991,
+    "enteloot_delta": 0,
+    "enteloot_after": 13421,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 491,
+    "type": "gather",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 991,
+    "tickAfter": 993,
+    "enteloot_delta": 0,
+    "enteloot_after": 13482,
+    "gained": {
+      "sheep": 8
+    },
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 492,
+    "type": "travel",
+    "valid": true,
+    "ticks": 3,
+    "tickBefore": 993,
+    "tickAfter": 996,
+    "enteloot_delta": 0,
+    "enteloot_after": 13482,
+    "gained": {},
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 493,
+    "type": "travel",
+    "valid": true,
+    "ticks": 2,
+    "tickBefore": 996,
+    "tickAfter": 998,
+    "enteloot_delta": 0,
+    "enteloot_after": 13482,
+    "gained": {},
+    "spent": {},
+    "reason": null
+  },
+  {
+    "index": 494,
+    "type": "sell",
+    "valid": true,
+    "ticks": 1,
+    "tickBefore": 998,
+    "tickAfter": 999,
+    "enteloot_delta": 19560,
+    "enteloot_after": 33042,
+    "gained": {},
+    "spent": {
+      "sheep": 3912
+    },
+    "reason": null
+  },
+  {
+    "index": 495,
+    "type": "sell",
+    "valid": true,
+    "ticks": 1,
+    "tickBefore": 999,
+    "tickAfter": 1000,
+    "enteloot_delta": 2512,
+    "enteloot_after": 35686,
+    "gained": {},
+    "spent": {
+      "fish": 628
+    },
+    "reason": null
+  }
+]

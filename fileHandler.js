@@ -1,21 +1,12 @@
-//* File to handle read and write json
-const fs = require('fs').promises;
-const path = require("path");
+const fs = require('fs');
 
-// Read Json from a file (filename) in the current directory
-async function readJson(fileName = "resources.json") {
-    const fileLocation = path.join(__dirname, fileName)
-    const data = await fs.readFile(fileLocation, 'utf8');
-
-    return JSON.parse(data);
+/**
+ * Thin wrapper around disk reads so every other module goes through
+ * one place to load JSON. Keeps config loaders testable/mockable.
+ */
+async function readJson(filePath) {
+  const raw = fs.readFileSync(filePath, 'utf-8');
+  return JSON.parse(raw);
 }
 
-// Write Json to a file called output.json in the current directory
-async function writeJson(data) {
-    const fileLocation = path.join(__dirname, "output.txt");
-    const json = JSON.stringify(data, null, 4);
-    
-    await fs.writeFile(fileLocation, json, "utf8");
-}
-
-module.exports = {readJson, writeJson }
+module.exports = { readJson };
