@@ -12,7 +12,7 @@ async function readJson(fileName = "resources.json") {
 
 // Write Json to a file called output.json in the current directory
 async function writeJson(data) {
-    const fileLocation = path.join(__dirname, "output.json");
+    const fileLocation = path.join(__dirname, "output.txt");
     const json = JSON.stringify(data, null, 4);
     
     await fs.writeFile(fileLocation, json, "utf8");

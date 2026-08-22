@@ -8,4 +8,10 @@ async function Main(){
     fh.writeJson(data);
 };
 
+
+function mainRun(){
+
+}
+
+
 Main()
