@@ -13,7 +13,7 @@ gameConfig.towns = Object.entries(rawData.towns).map(([townName, data]) => ({
   affinity: data.affinities && data.affinities.length > 0 ? data.affinities[0] : null,
   affinities: data.affinities || [],
   produces: Object.keys((data.production && data.production.resources) || {}),
-  production: data.production,
+  production: data.production ? { rate: data.production.rate, resources: { ...(data.production.resources || {}) } } : null,
   trickle: { rate: data.enteloot.rate, amount: data.enteloot.amount },
   itemRates: data['item-rates'] || {}
 }));
@@ -28,7 +28,7 @@ gameConfig.nodes = Object.entries(rawData.nodes).map(([nodeId, data]) => {
     yieldPer2Ticks: data.yield,
     gatherTime
   };
-  return { id: nodeId, type, resource: data.resource };
+  return { id: nodeId, type, resource: data.resource, yield: data.yield, gatherTime };
 });
 
 gameConfig.edges = rawData.routes.map(route => ({
