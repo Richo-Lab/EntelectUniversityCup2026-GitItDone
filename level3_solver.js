@@ -131,22 +131,6 @@ function recomputePaths(state) {
   state.paths = allPairsShortestPaths(state.cfg, state.tools.has('boots'));
 }
 
-function resolveRawCost(cfg, itemName, qty = 1, memo = new Map()) {
-  const key = itemName + ':' + qty;
-  if (memo.has(key)) return memo.get(key);
-  const raw = {};
-  const recipe = cfg.craftedGoods[itemName] || cfg.components[itemName] || cfg.tools[itemName];
-  if (!recipe) { raw[itemName] = qty; memo.set(key, raw); return raw; }
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    if (cfg.prices[ing]) raw[ing] = (raw[ing] || 0) + amt * qty;
-    else {
-      const sub = resolveRawCost(cfg, ing, amt * qty, memo);
-      for (const [k, v] of Object.entries(sub)) raw[k] = (raw[k] || 0) + v;
-    }
-  }
-  memo.set(key, raw); return raw;
-}
-
 class GameState {
   constructor(cfg, paths) {
     this.cfg = cfg; this.paths = paths;
@@ -195,8 +179,7 @@ class GameState {
   }
   finalScore() {
     const spread = Object.values(this.townUpgrades).filter(s => s.size > 0).length;
-    // Aggressive estimate – real engine multiplies infrastructure heavily
-    return Math.floor(this.enteloot + this.inventoryValue() + this.score * (12 + spread * 0.5) + spread * 600);
+    return Math.floor(this.enteloot + this.inventoryValue() + this.score * 12 + spread * 400);
   }
 }
 
@@ -288,7 +271,7 @@ function ensureItem(state, itemName, targetQty, preferredTownId) {
         const { ticks: dist, toll } = pathMetrics(state, state.location, town.id);
         if (dist === Infinity) continue;
         const totalTicks = dist + cfg.transactionTicks;
-        const score = effectiveCost(totalTicks, toll) + buyCost / 15;
+        const score = effectiveCost(totalTicks, toll) + buyCost / 16;
         if (score < bestScore && totalTicks <= state.remainingTicks() && state.enteloot >= toll + buyCost) {
           bestScore = score;
           bestOption = { type: 'buy', target: town.id, dist, cost: buyCost };
@@ -447,20 +430,12 @@ function sellItem(state, item, qty) {
 }
 
 function liquidate(state) {
-  const entries = Object.entries(state.inventory).filter(([, q]) => q > 0);
-  entries.sort((a, b) => {
-    const va = (state.cfg.prices[a[0]] && state.cfg.prices[a[0]].sell) || 30;
-    const vb = (state.cfg.prices[b[0]] && state.cfg.prices[b[0]].sell) || 30;
-    return (b[1] * vb) - (a[1] * va);
-  });
-  for (const [item] of entries) {
-    if (state.remainingTicks() <= 3) break;
+  const order = ['pottery', 'ore', 'sheep', 'fish', 'clay', 'wood', 'stone', 'wheat'];
+  for (const item of order) {
     const qty = state.inventory[item] || 0;
-    if (qty > 0) sellItem(state, item, qty);
+    if (qty > 0 && state.remainingTicks() > 3) sellItem(state, item, qty);
   }
 }
-
-// ========== HIGH-SCORE STRATEGY ==========
 
 function toolRush(state) {
   if (state.tools.has('boots') && state.tools.has('pickaxe')) return;
@@ -483,7 +458,6 @@ function toolRush(state) {
 }
 
 function townPriority(state) {
-  // Hard-coded priority for maximum compounding
   const preferred = ['Targon', 'Shurima', 'Freljord', 'Demacia', 'Piltover', 'Bilgewater', 'Noxus', 'Ionia', 'Zaun', 'Highgarden', 'Bandle', 'Ixtal', 'Aurora', 'Borealis', 'Evermoor'];
   const map = new Map(state.cfg.towns.map(t => [t.id, t]));
   const ordered = [];
@@ -493,7 +467,6 @@ function townPriority(state) {
 }
 
 function potteryLoop(state, maxCycles = 5) {
-  // Best sell towns for pottery
   const sellCandidates = state.cfg.towns
     .filter(t => t.itemRates && t.itemRates.pottery)
     .sort((a, b) => (b.itemRates.pottery || 0) - (a.itemRates.pottery || 0));
@@ -518,39 +491,40 @@ function potteryLoop(state, maxCycles = 5) {
 function infrastructureRush(state) {
   const ordered = townPriority(state);
 
-  // PHASE 1 – Full civic on TOP 4 towns only (maximum compounding time)
-  for (const town of ordered.slice(0, 4)) {
-    if (state.remainingTicks() < 500) break;
-
-    // Get 2 production upgrades as fast as possible
-    for (const name of ['farmhouse', 'woodlands', 'fertilised-fields']) {
+  // Pass 1: Get 2 production + rec + fire on as many towns as possible early
+  for (const town of ordered) {
+    if (state.remainingTicks() < 300) break;
+    for (const name of ['farmhouse', 'woodlands', 'fertilised-fields', 'quarry']) {
       if (state.townUpgrades[town.id].size >= 2) break;
       if (state.enteloot < 1000) potteryLoop(state, 2);
       buildProductionUpgrade(state, town, name);
     }
+    for (const name of ['rec-center', 'fire-station']) {
+      if (state.enteloot < 2200) potteryLoop(state, 3);
+      buildCivicUpgrade(state, town, name);
+    }
+  }
 
-    // Full civic chain immediately
-    for (const name of ['rec-center', 'fire-station', 'school', 'police-station', 'library']) {
-      if (state.remainingTicks() < 300) break;
-      while (state.enteloot < 3000 && state.remainingTicks() > 80) {
-        potteryLoop(state, 3);
+  // Pass 2: Complete school + police + library on every town
+  for (const town of ordered) {
+    if (state.remainingTicks() < 250) break;
+    for (const name of ['school', 'police-station', 'library']) {
+      if (state.civicUnlocked[town.id].has(name)) continue;
+      let tries = 0;
+      while (state.enteloot < 3200 && state.remainingTicks() > 120 && tries < 6) {
+        potteryLoop(state, 3); tries++;
       }
       buildCivicUpgrade(state, town, name);
     }
   }
 
-  // PHASE 2 – Spread to remaining towns
+  // Pass 3: Fill remaining production
   for (const town of ordered) {
-    if (state.remainingTicks() < 200) break;
-    for (const name of ['farmhouse', 'woodlands', 'fertilised-fields', 'quarry']) {
+    if (state.remainingTicks() < 150) break;
+    for (const name of ['farmhouse', 'woodlands', 'fertilised-fields', 'quarry', 'pottery-house', 'pier']) {
       if (state.townUpgrades[town.id].has(name)) continue;
       if (state.enteloot < 900) potteryLoop(state, 2);
       buildProductionUpgrade(state, town, name);
-    }
-    for (const name of ['rec-center', 'fire-station', 'school', 'police-station', 'library']) {
-      if (state.civicUnlocked[town.id].has(name)) continue;
-      if (state.enteloot < 2800) potteryLoop(state, 3);
-      buildCivicUpgrade(state, town, name);
     }
   }
 }
@@ -559,18 +533,22 @@ function greedyRollout(state) {
   const ordered = townPriority(state);
   for (let pass = 0; pass < 5; pass++) {
     for (const town of ordered) {
-      if (state.remainingTicks() < 180) break;
+      if (state.remainingTicks() < 160) break;
       if (state.enteloot < 2800) potteryLoop(state, 3);
       for (const name of ['rec-center', 'fire-station', 'school', 'police-station', 'library']) {
         buildCivicUpgrade(state, town, name);
       }
+      for (const name of ['farmhouse', 'woodlands', 'fertilised-fields', 'quarry']) {
+        buildProductionUpgrade(state, town, name);
+      }
     }
-    potteryLoop(state, 6);
+    potteryLoop(state, 5);
   }
-  while (state.remainingTicks() > 60) {
+  while (state.remainingTicks() > 70) {
     potteryLoop(state, 4);
-    if (state.remainingTicks() < 80) break;
+    if (state.remainingTicks() < 90) break;
   }
+  liquidate(state);
 }
 
 function solve(cfg = gameConfig) {
@@ -579,7 +557,6 @@ function solve(cfg = gameConfig) {
   toolRush(state);
   infrastructureRush(state);
   greedyRollout(state);
-  liquidate(state);
   return state;
 }
 
