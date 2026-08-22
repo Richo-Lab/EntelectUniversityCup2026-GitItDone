@@ -1,10 +1,6 @@
 const fs = require('fs');
 const { solve, gameConfig } = require('./level3_solver');
 
-function normKey(key) {
-  return String(key).replace(/-/g, '_');
-}
-
 const rawData = JSON.parse(fs.readFileSync('3.txt', 'utf8'));
 
 gameConfig.total_ticks = rawData.run.total_ticks;
@@ -16,11 +12,9 @@ gameConfig.towns = Object.entries(rawData.towns).map(([townName, data]) => ({
   name: townName,
   affinity: data.affinities && data.affinities.length > 0 ? data.affinities[0] : null,
   affinities: data.affinities || [],
-  produces: Object.keys((data.production && data.production.resources) || {}).map(normKey),
+  produces: Object.keys((data.production && data.production.resources) || {}),
   trickle: { rate: data.enteloot.rate, amount: data.enteloot.amount },
-  itemRates: Object.fromEntries(
-    Object.entries(data['item-rates'] || {}).map(([item, price]) => [normKey(item), price])
-  )
+  itemRates: data['item-rates'] || {}
 }));
 
 gameConfig.nodeTypes = {};
@@ -28,12 +22,12 @@ gameConfig.nodes = Object.entries(rawData.nodes).map(([nodeId, data]) => {
   const type = data.type;
   const gatherTime = data['gather-time'] != null ? data['gather-time'] : (type === 'mine' ? 3 : 2);
   gameConfig.nodeTypes[type] = {
-    resource: normKey(data.resource),
+    resource: data.resource,
     yieldPerAction: data.yield,
     yieldPer2Ticks: data.yield,
     gatherTime
   };
-  return { id: nodeId, type, resource: normKey(data.resource) };
+  return { id: nodeId, type, resource: data.resource };
 });
 
 gameConfig.edges = rawData.routes.map(route => ({
