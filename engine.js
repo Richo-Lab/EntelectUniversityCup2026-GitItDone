@@ -327,12 +327,17 @@ class Simulation {
         totalInventoryValue += value;
       }
     }
+    let totalSaleRevenue = 0;
+    for (const [item, qty] of Object.entries(this.soldQty)) {
+      if (qty > 0 && RESOURCES[item]) totalSaleRevenue += qty * RESOURCES[item].sell;
+    }
     return {
       finalTick: this.tick,
       totalTicks: this.totalTicks,
       finalEnteloot: this.currentEnteloot(),
       totalEnteletGenerated: this.trickleEnteloot(this.tick), // passive-only
       itemsSoldCount: this.itemsSoldCount,
+      totalSaleRevenue,
       inventoryValue,
       totalInventoryValue,
       location: this.location,

@@ -1474,12 +1474,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "N2"
     },
@@ -1488,9 +1482,34 @@
       "destination": "Piltover"
     },
     {
+      "type": "buy",
+      "item": "clay",
+      "quantity": 1
+    },
+    {
       "type": "sell",
       "item": "sheep",
-      "quantity": 3912
+      "quantity": 3896
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 628
+    },
+    {
+      "type": "sell",
+      "item": "clay",
+      "quantity": 571
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 396
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 198
     }
   ]
 }

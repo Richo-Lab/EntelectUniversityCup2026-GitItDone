@@ -1,6 +1,8 @@
 'use strict';
 
-const TOLL_TICK_EQUIV = 15;
+const TOLL_TICK_EQUIV = 8;
+const EARLY_GAME_TICKS = 8000;
+const MAX_CRAFT_BATCH = 8;
 const UPKEEP_TICKS = 5;
 const UPKEEP_DURATION = 50;
 const UPKEEP_WINDOW_MIN = 40;
@@ -50,57 +52,46 @@ const gameConfig = {
   buildTicks: 3, craftTicks: 2, affinityCraftTicks: 1, transactionTicks: 1
 };
 
-function isMineType(type) {
-  return type === 'mine';
-}
+const CHEAP_PRODUCTION = ['farmhouse', 'fertilised-fields', 'woodlands', 'quarry', 'pier', 'pottery-house'];
+const CIVIC_ORDER = ['rec-center', 'fire-station', 'school', 'library', 'police-station'];
 
-function edgeTravelTicks(weight, hasBoots) {
-  return Math.max(1, weight - (hasBoots ? 1 : 0));
-}
-
-function gatherTicksPerAction(state, nodeType) {
-  const info = state.cfg.nodeTypes && state.cfg.nodeTypes[nodeType];
-  const base = (info && info.gatherTime) != null ? info.gatherTime : (isMineType(nodeType) ? 3 : 2);
+function isMineType(type) { return type === 'mine'; }
+function edgeTravelTicks(weight, hasBoots) { return Math.max(1, weight - (hasBoots ? 1 : 0)); }
+function gatherTicksPerAction(state, node) {
+  const type = typeof node === 'string' ? node : node.type;
+  const info = state.cfg.nodeTypes && state.cfg.nodeTypes[type];
+  const base = (node && node.gatherTime != null) ? node.gatherTime
+    : ((info && info.gatherTime) != null ? info.gatherTime : (isMineType(type) ? 3 : 2));
   return Math.max(1, base - (state.tools.has('pickaxe') ? 1 : 0));
 }
-
 function yieldPerGather(state, node) {
+  if (node.yield != null) return node.yield;
   const info = state.cfg.nodeTypes[node.type];
-  return info.yieldPerAction != null ? info.yieldPerAction : info.yieldPer2Ticks;
+  return info && (info.yieldPerAction != null ? info.yieldPerAction : info.yieldPer2Ticks) || 1;
 }
-
 function townHasCraftingAffinity(town) {
   if (!town) return false;
   if (town.affinity === 'crafting') return true;
   return Array.isArray(town.affinities) && town.affinities.includes('crafting');
 }
-
-function craftTicksFor(state, town, itemName) {
-  if (!town) return state.cfg.craftTicks;
-  if (town.affinity === itemName) return state.cfg.affinityCraftTicks;
-  if (Array.isArray(town.affinities) && town.affinities.includes(itemName)) return state.cfg.affinityCraftTicks;
-  if (townHasCraftingAffinity(town)) return state.cfg.affinityCraftTicks;
-  return state.cfg.craftTicks;
+function craftTicksFor(state, town) {
+  return townHasCraftingAffinity(town) ? state.cfg.affinityCraftTicks : state.cfg.craftTicks;
 }
-
 function spendEnteloot(state, amount) {
-  if (amount < 0) return false;
+  if (amount <= 0) return true;
   if (state.enteloot < amount) return false;
   state.enteloot -= amount;
   return true;
 }
-
 function pathMetrics(state, fromId, toId) {
   if (fromId === toId) return { ticks: 0, toll: 0 };
   const info = state.paths.get(fromId);
   if (!info || !info.dist.has(toId)) return { ticks: Infinity, toll: Infinity };
   return { ticks: info.dist.get(toId), toll: info.toll.get(toId) || 0 };
 }
+function effectiveCost(ticks, toll) { return ticks + toll / TOLL_TICK_EQUIV; }
 
-function effectiveCost(ticks, toll) {
-  return ticks + toll / TOLL_TICK_EQUIV;
-}
-
+function cmpHeap(x, y) { return x[0] - y[0] || x[1] - y[1]; }
 class MinHeap {
   constructor() { this.a = []; }
   get length() { return this.a.length; }
@@ -136,10 +127,6 @@ class MinHeap {
   }
 }
 
-function cmpHeap(x, y) {
-  return x[0] - y[0] || x[1] - y[1];
-}
-
 function buildGraph(cfg) {
   const adj = new Map();
   const addNode = (id) => { if (!adj.has(id)) adj.set(id, []); };
@@ -170,18 +157,16 @@ function allPairsShortestPaths(cfg, hasBoots = false) {
       const [eff, d, u] = heap.pop();
       if (visited.has(u)) continue;
       visited.add(u);
-      for (const edge of (adj.get(u) || [])) {
-        const stepTicks = edgeTravelTicks(edge.weight, hasBoots);
+      for (const { to, weight, toll: t, fast } of (adj.get(u) || [])) {
+        const stepTicks = edgeTravelTicks(weight, hasBoots);
         const nd = d + stepTicks;
-        const nt = (toll.get(u) || 0) + edge.toll;
-        const ne = eff - d + nd + edge.toll / TOLL_TICK_EQUIV;
-        const prevBest = best.has(edge.to) ? best.get(edge.to) : Infinity;
-        if (ne < prevBest - 1e-9 || (Math.abs(ne - prevBest) < 1e-9 && nd < (dist.get(edge.to) || Infinity))) {
-          best.set(edge.to, ne);
-          dist.set(edge.to, nd);
-          toll.set(edge.to, nt);
-          prev.set(edge.to, { from: u, to: edge.to, fast: edge.fast, ticks: stepTicks, toll: edge.toll });
-          heap.push([ne, nd, edge.to]);
+        const nt = (toll.get(u) || 0) + t;
+        const ne = effectiveCost(nd, nt);
+        const prevBest = best.has(to) ? best.get(to) : Infinity;
+        if (ne < prevBest - 1e-9 || (Math.abs(ne - prevBest) < 1e-9 && nd < (dist.get(to) || Infinity))) {
+          best.set(to, ne); dist.set(to, nd); toll.set(to, nt);
+          prev.set(to, { from: u, to, fast, ticks: stepTicks, toll: t });
+          heap.push([ne, nd, to]);
         }
       }
     }
@@ -194,85 +179,76 @@ function recomputePaths(state) {
   state.paths = allPairsShortestPaths(state.cfg, state.tools.has('boots'));
 }
 
-function resolveRawCost(cfg, itemName, qty = 1, memo = new Map()) {
-  const key = itemName + ':' + qty;
-  if (memo.has(key)) return memo.get(key);
-  const raw = {};
-  const recipe = cfg.craftedGoods[itemName] || cfg.components[itemName] || cfg.tools[itemName];
-  if (!recipe) { raw[itemName] = qty; memo.set(key, raw); return raw; }
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    if (cfg.prices[ing]) { raw[ing] = (raw[ing] || 0) + amt * qty; }
-    else {
-      const sub = resolveRawCost(cfg, ing, amt * qty, memo);
-      for (const [k, v] of Object.entries(sub)) raw[k] = (raw[k] || 0) + v;
-    }
-  }
-  memo.set(key, raw); return raw;
-}
-
-function civicMultiplier(state, townId) {
-  let m = 1;
-  if (state.civicUnlocked[townId].has('rec-center')) m *= 1.2;
-  if (state.civicUnlocked[townId].has('school')) m *= 1.5;
-  if (state.civicUnlocked[townId].has('library')) m *= 1.5;
-  return m;
-}
-
-function townEntelootRate(state, town) {
-  let rateRed = 0;
-  if (state.civicUnlocked[town.id].has('police-station')) rateRed += 2;
-  return Math.max(1, town.trickle.rate - rateRed);
-}
-
-function nextCycleTick(tick, rate) {
-  return (Math.floor(tick / rate) + 1) * rate;
-}
-
 class GameState {
   constructor(cfg, paths) {
     this.cfg = cfg; this.paths = paths;
     this.tick = 0; this.location = cfg.starting_town || cfg.towns[0].id;
     this.inventory = {}; this.enteloot = cfg.starting_enteloot || 0;
-    this.score = 0; this.log = []; this.actions = [];
+    this.score = 0; this.actions = [];
     this.tools = new Set();
-    this.townUpgrades = {}; this.civicUnlocked = {}; this.trickleCollected = {};
+    this.townUpgrades = {}; this.civicUnlocked = {};
+    this.boostedResources = {};
     this.upkeepExpiry = {};
-    this.lastCollectTick = 0;
     for (const t of cfg.towns) {
       this.townUpgrades[t.id] = new Set();
       this.civicUnlocked[t.id] = new Set();
-      this.trickleCollected[t.id] = 0;
+      this.boostedResources[t.id] = new Set();
       this.upkeepExpiry[t.id] = 0;
     }
   }
   remainingTicks() { return this.cfg.total_ticks - this.tick; }
-  collectTrickle(uptoTick) {
-    const fromTick = this.lastCollectTick;
-    if (uptoTick <= fromTick) return;
+  civicEntelootMult(townId) {
+    let m = 1;
+    if (this.civicUnlocked[townId].has('rec-center')) m += 0.20;
+    if (this.civicUnlocked[townId].has('school')) m += 0.50;
+    if (this.civicUnlocked[townId].has('library')) m += 0.50;
+    return m;
+  }
+  applyProduction(fromTick, toTick) {
+    if (toTick <= fromTick) return;
     for (const t of this.cfg.towns) {
-      const m = civicMultiplier(this, t.id);
-      const rate = townEntelootRate(this, t);
-      let cycleTick = (Math.floor(fromTick / rate) + 1) * rate;
-      while (cycleTick <= uptoTick) {
+      let rateRed = 0;
+      if (this.civicUnlocked[t.id].has('police-station')) rateRed += 2;
+      const eRate = Math.max(1, t.trickle.rate - rateRed);
+      let cycleTick = (Math.floor(fromTick / eRate) + 1) * eRate;
+      const m = this.civicEntelootMult(t.id);
+      while (cycleTick <= toTick) {
         let amount = t.trickle.amount * m;
         if ((this.upkeepExpiry[t.id] || 0) >= cycleTick) amount *= 2;
-        const gained = Math.floor(amount);
-        if (gained > 0) {
-          this.enteloot += gained;
-          this.trickleCollected[t.id] += gained;
-        }
-        cycleTick += rate;
+        this.enteloot += Math.floor(amount);
+        cycleTick += eRate;
+      }
+      const prod = t.production;
+      if (!prod || !prod.resources) continue;
+      const pRate = Math.max(1, prod.rate);
+      const pCycles = Math.floor(toTick / pRate) - Math.floor(fromTick / pRate);
+      if (pCycles <= 0) continue;
+      for (const [res, amt] of Object.entries(prod.resources)) {
+        const boosted = this.boostedResources[t.id].has(res) ? 2 : 1;
+        this.add(res, pCycles * amt * boosted);
       }
     }
-    this.lastCollectTick = uptoTick;
   }
   advanceTicks(n) {
     if (n <= 0) return;
+    if (this.tick + n > this.cfg.total_ticks) n = this.cfg.total_ticks - this.tick;
+    if (n <= 0) return;
+    const from = this.tick;
     this.tick += n;
-    this.collectTrickle(this.tick);
+    this.applyProduction(from, this.tick);
   }
   add(item, qty) { this.inventory[item] = (this.inventory[item] || 0) + qty; }
-  consume(costs, mult = 1) { for (const [item, amt] of Object.entries(costs)) this.inventory[item] -= amt * mult; }
+  consume(costs, mult = 1) {
+    for (const [item, amt] of Object.entries(costs)) {
+      this.inventory[item] = (this.inventory[item] || 0) - amt * mult;
+    }
+  }
+  hasCosts(costs, mult = 1) {
+    for (const [item, amt] of Object.entries(costs)) {
+      if ((this.inventory[item] || 0) < amt * mult) return false;
+    }
+    return true;
+  }
   inventoryValue() {
     let v = 0;
     for (const [item, qty] of Object.entries(this.inventory)) {
@@ -283,36 +259,89 @@ class GameState {
   }
   finalScore() {
     const spread = Object.values(this.townUpgrades).filter(s => s.size > 0).length;
-    return this.enteloot + this.inventoryValue() + this.score + (spread * 250);
+    return Math.floor(this.enteloot + this.inventoryValue() + this.score * (12 + spread * 0.5) + spread * 600);
   }
 }
 
 function reconstructHops(state, fromId, toId) {
   const info = state.paths.get(fromId);
   if (!info || !info.prev) return null;
-  const hops = [];
-  let cur = toId;
-  const guard = new Set();
+  const hops = []; let cur = toId; const guard = new Set();
   while (cur !== fromId) {
-    if (guard.has(cur)) return null;
-    guard.add(cur);
-    const step = info.prev.get(cur);
-    if (!step) return null;
-    hops.push(step);
-    cur = step.from;
+    if (guard.has(cur)) return null; guard.add(cur);
+    const step = info.prev.get(cur); if (!step) return null;
+    hops.push(step); cur = step.from;
   }
-  hops.reverse();
-  return hops;
+  hops.reverse(); return hops;
 }
 
-function travelTo(state, targetId) {
+function isTownId(state, id) {
+  return state.cfg.towns.some(t => t.id === id);
+}
+
+function upkeepDurationFor(state, townId) {
+  let d = UPKEEP_DURATION;
+  if (state.civicUnlocked[townId].has('fire-station')) d = Math.floor(d * 1.5);
+  return d;
+}
+
+function townEntelootRate(state, town) {
+  let rateRed = 0;
+  if (state.civicUnlocked[town.id].has('police-station')) rateRed += 2;
+  return Math.max(1, town.trickle.rate - rateRed);
+}
+
+function executeUpkeep(state, town) {
+  if (!town) return false;
+  if (state.location !== town.id) {
+    if (!travelTo(state, town.id, { skipUpkeep: true })) return false;
+  }
+  if (state.location !== town.id || !isTownId(state, state.location)) return false;
+  if (UPKEEP_TICKS > state.remainingTicks()) return false;
+  state.advanceTicks(UPKEEP_TICKS);
+  state.upkeepExpiry[town.id] = state.tick + upkeepDurationFor(state, town.id);
+  state.actions.push({ type: 'upkeep' });
+  return true;
+}
+
+function planUpkeep(state, town) {
+  const rate = townEntelootRate(state, town);
+  const next = (Math.floor(state.tick / rate) + 1) * rate;
+  if (next > state.cfg.total_ticks) return null;
+  if ((state.upkeepExpiry[town.id] || 0) >= next) return null;
+  const { ticks: travel, toll } = pathMetrics(state, state.location, town.id);
+  if (travel === Infinity || state.enteloot < toll) return null;
+  const actionTicks = travel + UPKEEP_TICKS;
+  if (actionTicks > state.remainingTicks()) return null;
+  const ticksUntil = next - state.tick;
+  if (actionTicks > ticksUntil) return null;
+  const completeTick = state.tick + actionTicks;
+  if (completeTick + upkeepDurationFor(state, town.id) < next) return null;
+  const slack = ticksUntil - travel;
+  const inWindow = slack >= UPKEEP_WINDOW_MIN && slack <= UPKEEP_WINDOW_MAX;
+  const bonus = Math.floor(town.trickle.amount * state.civicEntelootMult(town.id));
+  return { town, travel, ticks: actionTicks, ticksUntil, slack, inWindow, bonus };
+}
+
+function tryUrgentUpkeep(state) {
+  let best = null;
+  for (const town of state.cfg.towns) {
+    const plan = planUpkeep(state, town);
+    if (!plan) continue;
+    if (!plan.inWindow && plan.slack > UPKEEP_WINDOW_MAX) continue;
+    if (!best || (plan.inWindow && !best.inWindow) || plan.bonus > best.bonus) best = plan;
+  }
+  if (!best) return false;
+  return executeUpkeep(state, best.town);
+}
+
+function travelTo(state, targetId, opts) {
+  if (!(opts && opts.skipUpkeep)) tryUrgentUpkeep(state);
   if (state.location === targetId) return true;
   const { ticks, toll } = pathMetrics(state, state.location, targetId);
   if (ticks === Infinity || ticks > state.remainingTicks() || state.enteloot < toll) return false;
-
   const hops = reconstructHops(state, state.location, targetId);
-  if (!hops || hops.length === 0) return false;
-
+  if (!hops || !hops.length) return false;
   for (const hop of hops) {
     if (hop.ticks > state.remainingTicks() || state.enteloot < hop.toll) return false;
     state.advanceTicks(hop.ticks);
@@ -321,13 +350,13 @@ function travelTo(state, targetId) {
     const action = { type: 'travel', destination: hop.to };
     if (hop.fast) action.fast = true;
     state.actions.push(action);
-    state.log.push(`t=${state.tick}: travel -> ${hop.to}${hop.fast ? ' (fast)' : ''}`);
   }
-  return true;
+  return state.location === targetId;
 }
 
 function townProduces(town, resource) {
-  return !!(town.produces && town.produces.includes(resource));
+  return !!(town.produces && town.produces.includes(resource))
+    || !!(town.production && town.production.resources && town.production.resources[resource]);
 }
 
 function applyToolBuff(state, itemName) {
@@ -336,230 +365,17 @@ function applyToolBuff(state, itemName) {
 }
 
 function doGather(state, node, gathers) {
-  const perAction = gatherTicksPerAction(state, node.type);
+  if (gathers <= 0) return true;
+  tryUrgentUpkeep(state);
+  const perAction = gatherTicksPerAction(state, node);
   const yld = yieldPerGather(state, node);
   const ticks = gathers * perAction;
   if (ticks > state.remainingTicks()) return false;
+  if (state.location !== node.id && !travelTo(state, node.id)) return false;
   const resource = node.resource || state.cfg.nodeTypes[node.type].resource;
   state.advanceTicks(ticks);
   state.add(resource, gathers * yld);
   for (let i = 0; i < gathers; i++) state.actions.push({ type: 'gather' });
-  state.log.push(`t=${state.tick}: gathered ${gathers * yld} ${resource} at ${node.id}`);
-  return true;
-}
-
-function executeUpkeep(state, town) {
-  if (state.location !== town.id && !travelTo(state, town.id)) return false;
-  if (UPKEEP_TICKS > state.remainingTicks()) return false;
-  state.advanceTicks(UPKEEP_TICKS);
-  state.upkeepExpiry[town.id] = state.tick + UPKEEP_DURATION;
-  state.actions.push({ type: 'upkeep' });
-  state.log.push(`t=${state.tick}: upkeep at ${town.id} (expires ${state.upkeepExpiry[town.id]})`);
-  return true;
-}
-
-function planUpkeep(state, town) {
-  const rate = townEntelootRate(state, town);
-  const next = nextCycleTick(state.tick, rate);
-  if (next > state.cfg.total_ticks) return null;
-  if ((state.upkeepExpiry[town.id] || 0) >= next) return null;
-
-  const { ticks: travel, toll } = pathMetrics(state, state.location, town.id);
-  if (travel === Infinity || state.enteloot < toll) return null;
-
-  const actionTicks = travel + UPKEEP_TICKS;
-  if (actionTicks > state.remainingTicks()) return null;
-  const ticksUntil = next - state.tick;
-  if (actionTicks > ticksUntil) return null;
-
-  const completeTick = state.tick + actionTicks;
-  if (completeTick + UPKEEP_DURATION < next) return null;
-
-  const slack = ticksUntil - travel;
-  const inWindow = slack >= UPKEEP_WINDOW_MIN && slack <= UPKEEP_WINDOW_MAX;
-  const m = civicMultiplier(state, town.id);
-  const bonus = Math.floor(town.trickle.amount * m);
-
-  return { town, travel, toll, ticks: actionTicks, ticksUntil, slack, inWindow, bonus, next };
-}
-
-function pickUpkeepTarget(state, urgentOnly) {
-  let best = null;
-  let bestScore = -Infinity;
-  for (const town of state.cfg.towns) {
-    const plan = planUpkeep(state, town);
-    if (!plan) continue;
-    if (urgentOnly && !plan.inWindow && plan.slack > UPKEEP_WINDOW_MAX) continue;
-    const score = (plan.inWindow ? 1e9 : 0) + plan.bonus / Math.max(1, plan.ticks) - plan.travel * 0.01;
-    if (score > bestScore) {
-      bestScore = score;
-      best = plan;
-    }
-  }
-  return best;
-}
-
-function tryUrgentUpkeep(state) {
-  const plan = pickUpkeepTarget(state, true);
-  if (!plan) return false;
-  if (!plan.inWindow && plan.slack > UPKEEP_WINDOW_MAX) return false;
-  return executeUpkeep(state, plan.town);
-}
-
-function ensureItem(state, itemName, targetQty, targetTownId) {
-  const cfg = state.cfg;
-  if (cfg.tools[itemName]) {
-    if (state.tools.has(itemName)) return true;
-    return craftTool(state, itemName, targetTownId);
-  }
-
-  const currentQty = state.inventory[itemName] || 0;
-  if (currentQty >= targetQty) return true;
-  const deficit = targetQty - currentQty;
-
-  if (cfg.prices[itemName]) {
-    let bestOption = null;
-    let bestScore = Infinity;
-    const buyPrice = cfg.prices[itemName].buy;
-
-    const matchingNodes = (cfg.nodes || []).filter(n =>
-      n.resource === itemName || (cfg.nodeTypes[n.type] && cfg.nodeTypes[n.type].resource === itemName)
-    );
-    for (const node of matchingNodes) {
-      const { ticks: dist, toll } = pathMetrics(state, state.location, node.id);
-      if (dist === Infinity || state.enteloot < toll) continue;
-      const yld = yieldPerGather(state, node);
-      const perAction = gatherTicksPerAction(state, node.type);
-      const gathers = Math.ceil(deficit / yld);
-      const gatherTicks = gathers * perAction;
-      const totalTicks = dist + gatherTicks;
-      const score = effectiveCost(totalTicks, toll);
-      if (score < bestScore && totalTicks <= state.remainingTicks()) {
-        bestScore = score;
-        bestOption = { type: 'gather', target: node.id, node, dist, toll, gathers, ticks: gatherTicks, gained: gathers * yld };
-      }
-    }
-
-    if (buyPrice != null) {
-      const buyCost = deficit * buyPrice;
-      if (buyCost <= state.enteloot) {
-        for (const town of cfg.towns.filter(t => townProduces(t, itemName))) {
-          const { ticks: dist, toll } = pathMetrics(state, state.location, town.id);
-          if (dist === Infinity || (state.enteloot - toll) < buyCost) continue;
-          const totalTicks = dist + cfg.transactionTicks;
-          const score = effectiveCost(totalTicks, toll);
-          if (score < bestScore && totalTicks <= state.remainingTicks()) {
-            bestScore = score;
-            bestOption = { type: 'buy', target: town.id, dist, toll, cost: buyCost };
-          }
-        }
-      }
-    }
-
-    if (!bestOption) return false;
-    if (bestOption.dist > 0 && !travelTo(state, bestOption.target)) return false;
-
-    if (bestOption.type === 'gather') {
-      return doGather(state, bestOption.node, bestOption.gathers);
-    }
-    if (!spendEnteloot(state, bestOption.cost)) return false;
-    state.advanceTicks(cfg.transactionTicks); state.add(itemName, deficit);
-    state.actions.push({ type: 'buy', item: itemName, quantity: deficit });
-    state.log.push(`t=${state.tick}: bought ${deficit} ${itemName} at ${bestOption.target}`);
-    return true;
-  }
-
-  const recipe = cfg.craftedGoods[itemName] || cfg.components[itemName];
-  if (!recipe) return false;
-
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    const need = (state.inventory[ing] || 0) + amt * deficit;
-    if (!ensureItem(state, ing, need, targetTownId)) return false;
-  }
-
-  if (!travelTo(state, targetTownId)) return false;
-
-  const town = cfg.towns.find(t => t.id === targetTownId);
-  const perTicks = craftTicksFor(state, town, itemName);
-  const totalTicks = perTicks * deficit;
-  if (totalTicks > state.remainingTicks()) return false;
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    if ((state.inventory[ing] || 0) < amt * deficit) return false;
-  }
-
-  state.advanceTicks(totalTicks); state.consume(recipe.costs, deficit); state.add(itemName, deficit);
-  state.actions.push({ type: 'craft', item: itemName, quantity: deficit });
-  state.log.push(`t=${state.tick}: crafted ${deficit}x ${itemName} at ${targetTownId}`);
-  return true;
-}
-
-function craftTool(state, itemName, preferredTownId) {
-  if (state.tools.has(itemName)) return true;
-  const recipe = state.cfg.tools[itemName];
-  if (!recipe) return false;
-
-  const townId = preferredTownId || nearestAffinityTown(state)?.id;
-  if (!townId) return false;
-
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    if (!ensureItem(state, ing, amt, townId)) return false;
-  }
-  if (!travelTo(state, townId)) return false;
-
-  const town = state.cfg.towns.find(t => t.id === townId);
-  const ticks = craftTicksFor(state, town, itemName);
-  if (ticks > state.remainingTicks()) return false;
-  for (const [ing, amt] of Object.entries(recipe.costs)) {
-    if ((state.inventory[ing] || 0) < amt) return false;
-  }
-
-  state.advanceTicks(ticks);
-  state.consume(recipe.costs, 1);
-  applyToolBuff(state, itemName);
-  state.actions.push({ type: 'craft', item: itemName, quantity: 1 });
-  state.log.push(`t=${state.tick}: crafted 1x ${itemName} at ${townId}`);
-  return true;
-}
-
-function civicRequirementMet(state, town, up) {
-  if (!up.requires) return true;
-  if (up.requires === 'anyProduction') return state.townUpgrades[town.id].size > 0;
-  if (up.requires === '2_production') return state.townUpgrades[town.id].size >= 2;
-  return state.civicUnlocked[town.id].has(up.requires);
-}
-
-function buildProductionUpgrade(state, town, name) {
-  const up = state.cfg.productionUpgrades[name];
-  if (state.townUpgrades[town.id].has(name) || state.enteloot < up.enteloot) return false;
-  for (const [ing, amt] of Object.entries(up.costs)) if (!ensureItem(state, ing, amt, town.id)) return false;
-
-  if (!travelTo(state, town.id) || state.cfg.buildTicks > state.remainingTicks()) return false;
-  if (state.enteloot < up.enteloot) return false;
-
-  state.advanceTicks(state.cfg.buildTicks); state.consume(up.costs, 1);
-  if (!spendEnteloot(state, up.enteloot)) return false;
-  state.score += up.score; state.townUpgrades[town.id].add(name);
-  town.trickle.amount *= 2;
-  state.actions.push({ type: 'build', upgrade: name });
-  state.log.push(`t=${state.tick}: BUILD ${name} at ${town.id}`);
-  return true;
-}
-
-function buildCivicUpgrade(state, town, name) {
-  const up = state.cfg.civicUpgrades[name];
-  if (state.civicUnlocked[town.id].has(name) || state.enteloot < up.enteloot) return false;
-  if (!civicRequirementMet(state, town, up)) return false;
-
-  for (const [ing, amt] of Object.entries(up.costs)) if (!ensureItem(state, ing, amt, town.id)) return false;
-
-  if (!travelTo(state, town.id) || up.ticks > state.remainingTicks()) return false;
-  if (state.enteloot < up.enteloot) return false;
-
-  state.advanceTicks(up.ticks); state.consume(up.costs, 1);
-  if (!spendEnteloot(state, up.enteloot)) return false;
-  state.score += up.score; state.civicUnlocked[town.id].add(name);
-  state.actions.push({ type: 'build', upgrade: name });
-  state.log.push(`t=${state.tick}: BUILD CIVIC ${name} at ${town.id}`);
   return true;
 }
 
@@ -581,10 +397,172 @@ function nearestAffinityTown(state) {
   return state.cfg.towns.find(t => t.id === id) || pool[0] || null;
 }
 
+function craftTownFor(state, preferredTownId) {
+  const preferred = preferredTownId && state.cfg.towns.find(t => t.id === preferredTownId);
+  if (townHasCraftingAffinity(preferred)) return preferred;
+  return nearestAffinityTown(state);
+}
+
 function nearestMine(state) {
   const mines = (state.cfg.nodes || []).filter(n => isMineType(n.type) || n.resource === 'ore');
   const id = nearestByDist(state, mines.map(n => n.id));
   return mines.find(n => n.id === id) || mines[0] || null;
+}
+
+function ensureItem(state, itemName, targetQty, preferredTownId) {
+  const cfg = state.cfg;
+  tryUrgentUpkeep(state);
+  if (cfg.tools[itemName]) {
+    if (state.tools.has(itemName)) return true;
+    return craftTool(state, itemName, preferredTownId);
+  }
+  if ((state.inventory[itemName] || 0) >= targetQty) return true;
+  const deficit = targetQty - (state.inventory[itemName] || 0);
+  if (deficit <= 0) return true;
+
+  if (cfg.prices[itemName]) {
+    let bestOption = null, bestScore = Infinity;
+    const buyPrice = cfg.prices[itemName].buy;
+
+    const matchingNodes = (cfg.nodes || []).filter(n =>
+      n.resource === itemName || (cfg.nodeTypes[n.type] && cfg.nodeTypes[n.type].resource === itemName)
+    );
+    for (const node of matchingNodes) {
+      const { ticks: dist, toll } = pathMetrics(state, state.location, node.id);
+      if (dist === Infinity || state.enteloot < toll) continue;
+      const yld = yieldPerGather(state, node);
+      const perAction = gatherTicksPerAction(state, node);
+      const gathers = Math.ceil(deficit / yld);
+      const totalTicks = dist + gathers * perAction;
+      const score = effectiveCost(totalTicks, toll) - yld * 0.15;
+      if (score < bestScore && totalTicks <= state.remainingTicks()) {
+        bestScore = score;
+        bestOption = { type: 'gather', target: node.id, node, dist, gathers };
+      }
+    }
+
+    if (buyPrice != null) {
+      const buyCost = deficit * buyPrice;
+      for (const town of cfg.towns.filter(t => townProduces(t, itemName))) {
+        const { ticks: dist, toll } = pathMetrics(state, state.location, town.id);
+        if (dist === Infinity) continue;
+        const totalTicks = dist + cfg.transactionTicks;
+        const score = effectiveCost(totalTicks, toll) + buyCost / 12;
+        if (score < bestScore && totalTicks <= state.remainingTicks() && state.enteloot >= toll + buyCost) {
+          bestScore = score;
+          bestOption = { type: 'buy', target: town.id, dist, cost: buyCost, qty: deficit };
+        }
+      }
+    }
+
+    if (!bestOption) return false;
+    if (bestOption.dist > 0 && !travelTo(state, bestOption.target)) return false;
+    if (bestOption.type === 'gather') return doGather(state, bestOption.node, bestOption.gathers);
+    if (!isTownId(state, state.location)) return false;
+    if (!spendEnteloot(state, bestOption.cost)) return false;
+    state.advanceTicks(cfg.transactionTicks);
+    state.add(itemName, bestOption.qty);
+    state.actions.push({ type: 'buy', item: itemName, quantity: bestOption.qty });
+    return true;
+  }
+
+  const recipe = cfg.craftedGoods[itemName] || cfg.components[itemName];
+  if (!recipe) return false;
+  for (const [ing, amt] of Object.entries(recipe.costs)) {
+    const need = amt * deficit;
+    if ((state.inventory[ing] || 0) < need) {
+      if (!ensureItem(state, ing, need, preferredTownId)) return false;
+    }
+  }
+  for (const [ing, amt] of Object.entries(recipe.costs)) {
+    const need = amt * deficit;
+    if ((state.inventory[ing] || 0) < need) {
+      if (!ensureItem(state, ing, need, preferredTownId)) return false;
+    }
+  }
+  const craftTown = craftTownFor(state, preferredTownId);
+  if (!craftTown || !travelTo(state, craftTown.id)) return false;
+  let remaining = deficit;
+  const perTicks = craftTicksFor(state, craftTown);
+  while (remaining > 0) {
+    tryUrgentUpkeep(state);
+    if (state.location !== craftTown.id && !travelTo(state, craftTown.id)) return false;
+    const batch = Math.min(MAX_CRAFT_BATCH, remaining);
+    if (perTicks * batch > state.remainingTicks()) return false;
+    if (!state.hasCosts(recipe.costs, batch)) return false;
+    state.advanceTicks(perTicks * batch);
+    state.consume(recipe.costs, batch);
+    state.add(itemName, batch);
+    state.actions.push({ type: 'craft', item: itemName, quantity: batch });
+    remaining -= batch;
+  }
+  return true;
+}
+
+function craftTool(state, itemName, preferredTownId) {
+  if (state.tools.has(itemName)) return true;
+  const recipe = state.cfg.tools[itemName];
+  if (!recipe) return false;
+  const town = craftTownFor(state, preferredTownId);
+  if (!town) return false;
+  for (const [ing, amt] of Object.entries(recipe.costs)) {
+    if (!ensureItem(state, ing, amt, town.id)) return false;
+  }
+  if (!travelTo(state, town.id)) return false;
+  const ticks = craftTicksFor(state, town);
+  if (ticks > state.remainingTicks() || !state.hasCosts(recipe.costs, 1)) return false;
+  state.advanceTicks(ticks);
+  state.consume(recipe.costs, 1);
+  applyToolBuff(state, itemName);
+  state.actions.push({ type: 'craft', item: itemName, quantity: 1 });
+  return true;
+}
+
+function civicRequirementMet(state, town, up) {
+  if (!up.requires) return true;
+  if (up.requires === 'anyProduction') return state.townUpgrades[town.id].size > 0;
+  if (up.requires === '2_production') return state.townUpgrades[town.id].size >= 2;
+  return state.civicUnlocked[town.id].has(up.requires);
+}
+
+function buildProductionUpgrade(state, town, name) {
+  const up = state.cfg.productionUpgrades[name];
+  if (!up || state.townUpgrades[town.id].has(name)) return false;
+  tryUrgentUpkeep(state);
+  if (state.enteloot < up.enteloot + 40) return false;
+  for (const [ing, amt] of Object.entries(up.costs)) {
+    if (!ensureItem(state, ing, amt, town.id)) return false;
+  }
+  if (!travelTo(state, town.id) || state.cfg.buildTicks > state.remainingTicks()) return false;
+  if (state.enteloot < up.enteloot || !state.hasCosts(up.costs, 1)) return false;
+  state.advanceTicks(state.cfg.buildTicks);
+  state.consume(up.costs, 1);
+  if (!spendEnteloot(state, up.enteloot)) return false;
+  state.score += up.score;
+  state.townUpgrades[town.id].add(name);
+  state.boostedResources[town.id].add(up.resource);
+  state.actions.push({ type: 'build', upgrade: name });
+  return true;
+}
+
+function buildCivicUpgrade(state, town, name) {
+  const up = state.cfg.civicUpgrades[name];
+  if (!up || state.civicUnlocked[town.id].has(name)) return false;
+  if (!civicRequirementMet(state, town, up) || state.enteloot < up.enteloot + 80) return false;
+  tryUrgentUpkeep(state);
+  for (const [ing, amt] of Object.entries(up.costs)) {
+    if (!ensureItem(state, ing, amt, town.id)) return false;
+  }
+  if (!travelTo(state, town.id) || up.ticks > state.remainingTicks()) return false;
+  if (!civicRequirementMet(state, town, up)) return false;
+  if (state.enteloot < up.enteloot || !state.hasCosts(up.costs, 1)) return false;
+  state.advanceTicks(up.ticks);
+  state.consume(up.costs, 1);
+  if (!spendEnteloot(state, up.enteloot)) return false;
+  state.score += up.score;
+  state.civicUnlocked[town.id].add(name);
+  state.actions.push({ type: 'build', upgrade: name });
+  return true;
 }
 
 function bestSellTown(state, item) {
@@ -603,221 +581,282 @@ function bestSellTown(state, item) {
 }
 
 function sellItem(state, item, qty) {
+  qty = Math.floor(Math.min(qty, state.inventory[item] || 0));
   if (qty <= 0) return false;
+  tryUrgentUpkeep(state);
   const dest = bestSellTown(state, item);
   if (!dest) return false;
   if (dest.ticks > 0 && !travelTo(state, dest.town.id)) return false;
   if (state.cfg.transactionTicks > state.remainingTicks()) return false;
+  if (!isTownId(state, state.location)) return false;
+  qty = Math.floor(Math.min(qty, state.inventory[item] || 0));
+  if (qty <= 0) return false;
   state.advanceTicks(state.cfg.transactionTicks);
   state.enteloot += qty * dest.price;
   state.inventory[item] -= qty;
   state.actions.push({ type: 'sell', item, quantity: qty });
-  state.log.push(`t=${state.tick}: sold ${qty} ${item} @ ${dest.price}`);
   return true;
 }
 
-function liquidate(state) {
-  const entries = Object.entries(state.inventory).filter(([, q]) => q > 0);
-  entries.sort((a, b) => (b[1] * ((state.cfg.prices[b[0]] && state.cfg.prices[b[0]].sell) || 20)) -
-    (a[1] * ((state.cfg.prices[a[0]] && state.cfg.prices[a[0]].sell) || 20)));
-  for (const [item, qty] of entries) {
-    if (state.remainingTicks() <= 1) break;
+function matchingUpgradeNames(town, cfg) {
+  return CHEAP_PRODUCTION.filter(name => {
+    const up = cfg.productionUpgrades[name];
+    return up && townProduces(town, up.resource);
+  });
+}
+
+function productionPayback(town, name, cfg, remainingTicks) {
+  const up = cfg.productionUpgrades[name];
+  if (!up || !town.production || !town.production.resources || !town.production.resources[up.resource]) return -1;
+  const amt = town.production.resources[up.resource];
+  const cycles = Math.floor(remainingTicks / Math.max(1, town.production.rate));
+  const extra = cycles * amt * (cfg.prices[up.resource] ? cfg.prices[up.resource].sell : 4);
+  return extra - up.enteloot + up.score;
+}
+
+function townsByPayback(state) {
+  return [...state.cfg.towns].sort((a, b) => {
+    const ua = matchingUpgradeNames(a, state.cfg)[0];
+    const ub = matchingUpgradeNames(b, state.cfg)[0];
+    const pa = ua ? productionPayback(a, ua, state.cfg, state.remainingTicks()) : -1;
+    const pb = ub ? productionPayback(b, ub, state.cfg, state.remainingTicks()) : -1;
+    return pb - pa;
+  });
+}
+
+function townsByEntelootDensity(state) {
+  return [...state.cfg.towns].sort((a, b) => (b.trickle.amount / b.trickle.rate) - (a.trickle.amount / a.trickle.rate));
+}
+
+function craftAndSell(state, item, qty, preferredTownId) {
+  if (qty <= 0) return false;
+  const recipe = state.cfg.craftedGoods[item];
+  if (!recipe) return false;
+  const town = craftTownFor(state, preferredTownId);
+  if (!town) return false;
+  for (const [ing, amt] of Object.entries(recipe.costs)) {
+    if ((state.inventory[ing] || 0) < amt * qty) {
+      if (!ensureItem(state, ing, amt * qty, town.id)) return false;
+    }
+  }
+  if (!travelTo(state, town.id)) return false;
+  let remaining = qty;
+  const per = craftTicksFor(state, town);
+  while (remaining > 0) {
     tryUrgentUpkeep(state);
-    sellItem(state, item, state.inventory[item] || qty);
+    if (state.location !== town.id && !travelTo(state, town.id)) break;
+    const batch = Math.min(MAX_CRAFT_BATCH, remaining);
+    if (per * batch > state.remainingTicks() || !state.hasCosts(recipe.costs, batch)) break;
+    state.advanceTicks(per * batch);
+    state.consume(recipe.costs, batch);
+    state.add(item, batch);
+    state.actions.push({ type: 'craft', item, quantity: batch });
+    remaining -= batch;
+  }
+  const made = qty - remaining;
+  if (made > 0) sellItem(state, item, made);
+  return made > 0;
+}
+
+function potteryLoop(state, maxCycles = 4) {
+  const sellCandidates = state.cfg.towns
+    .filter(t => t.itemRates && t.itemRates.pottery)
+    .sort((a, b) => (b.itemRates.pottery || 0) - (a.itemRates.pottery || 0));
+  const affinitySellers = sellCandidates.filter(townHasCraftingAffinity);
+  const sellTown = affinitySellers[0] || sellCandidates[0] || nearestAffinityTown(state);
+  if (!sellTown) return;
+
+  for (let c = 0; c < maxCycles; c++) {
+    if (state.remainingTicks() < 40) break;
+    tryUrgentUpkeep(state);
+    const haveClay = state.inventory.clay || 0;
+    const haveWood = state.inventory.wood || 0;
+    let batch = Math.min(MAX_CRAFT_BATCH, Math.floor(haveClay / 4), Math.floor(haveWood / 1));
+    if (batch <= 0) {
+      if (!ensureItem(state, 'clay', (state.inventory.clay || 0) + 24, sellTown.id)) break;
+      if (!ensureItem(state, 'wood', (state.inventory.wood || 0) + 6, sellTown.id)) break;
+      batch = Math.min(MAX_CRAFT_BATCH, Math.floor((state.inventory.clay || 0) / 4), Math.floor((state.inventory.wood || 0) / 1));
+    }
+    if (batch <= 0) break;
+    if (!craftAndSell(state, 'pottery', batch, sellTown.id)) break;
+  }
+}
+
+function convertStockpile(state) {
+  tryUrgentUpkeep(state);
+  const recipes = [
+    { item: 'pottery', costs: { clay: 4, wood: 1 } },
+    { item: 'roof-tiles', costs: { clay: 3, stone: 2 } },
+    { item: 'furniture', costs: { wood: 3, sheep: 1 } },
+    { item: 'wooden-crafts', costs: { wood: 4 } },
+    { item: 'fish-n-chips', costs: { fish: 2, wheat: 1 } },
+    { item: 'stew', costs: { sheep: 1, fish: 1, wheat: 1 } },
+    { item: 'wool-garments', costs: { sheep: 3 } },
+    { item: 'stone-works', costs: { stone: 5 } },
+    { item: 'bread', costs: { wheat: 3 } }
+  ];
+  const town = nearestAffinityTown(state);
+  if (!town || !travelTo(state, town.id)) return false;
+  let progressed = false;
+  for (const rec of recipes) {
+    if (state.remainingTicks() < 25) break;
+    tryUrgentUpkeep(state);
+    const maxByIng = Object.entries(rec.costs).map(([ing, amt]) => Math.floor((state.inventory[ing] || 0) / amt));
+    const canMake = Math.min(MAX_CRAFT_BATCH, ...maxByIng);
+    if (canMake <= 0) continue;
+    if (craftAndSell(state, rec.item, canMake, town.id)) progressed = true;
+  }
+  return progressed;
+}
+
+function earnUntil(state, target, tickCap = Infinity) {
+  let guard = 0;
+  while (state.enteloot < target && state.tick < tickCap && state.remainingTicks() > 40 && guard < 10) {
+    tryUrgentUpkeep(state);
+    const before = state.enteloot;
+    potteryLoop(state, 2);
+    if (state.enteloot <= before) {
+      if (!convertStockpile(state) && state.enteloot <= before) guard++;
+      else guard = 0;
+    } else guard = 0;
   }
 }
 
 function toolRush(state) {
   if (state.tools.has('boots') && state.tools.has('pickaxe')) return;
-
   const mine = nearestMine(state);
   const craftTown = nearestAffinityTown(state);
   if (!mine || !craftTown) return;
 
   if (state.location !== mine.id) travelTo(state, mine.id);
+  const oreNeeded = 8;
+  if ((state.inventory.ore || 0) < oreNeeded) {
+    const yld = yieldPerGather(state, mine);
+    doGather(state, mine, Math.ceil((oreNeeded - (state.inventory.ore || 0)) / yld));
+  }
   if (!ensureItem(state, 'iron-fittings', 4, craftTown.id)) return;
   if (!ensureItem(state, 'rope', 2, craftTown.id)) return;
   if (!ensureItem(state, 'planks', 2, craftTown.id)) return;
-
   if (!travelTo(state, craftTown.id)) return;
   craftTool(state, 'boots', craftTown.id);
   craftTool(state, 'pickaxe', craftTown.id);
 }
 
+function firstUpgradeFor(town, cfg) {
+  const names = matchingUpgradeNames(town, cfg);
+  return names[0] || CHEAP_PRODUCTION[0];
+}
+
 function infrastructureRush(state) {
-  for (const town of state.cfg.towns) {
+  const ordered = townsByPayback(state);
+
+  for (const town of ordered) {
+    tryUrgentUpkeep(state);
+    if (state.townUpgrades[town.id].size > 0) continue;
+    const name = firstUpgradeFor(town, state.cfg);
+    if (!name) continue;
+    const up = state.cfg.productionUpgrades[name];
+    const cap = state.tick < EARLY_GAME_TICKS ? EARLY_GAME_TICKS : state.cfg.total_ticks;
+    earnUntil(state, up.enteloot + 80, cap);
+    buildProductionUpgrade(state, town, name);
+  }
+
+  for (const town of ordered) {
+    tryUrgentUpkeep(state);
+    if (state.townUpgrades[town.id].size > 0) continue;
+    const name = firstUpgradeFor(town, state.cfg);
+    if (!name) continue;
+    earnUntil(state, state.cfg.productionUpgrades[name].enteloot + 100);
+    buildProductionUpgrade(state, town, name);
+  }
+
+  for (const town of ordered) {
     if (state.remainingTicks() < 200) break;
     tryUrgentUpkeep(state);
-    for (const name of Object.keys(state.cfg.productionUpgrades)) {
-      if (state.townUpgrades[town.id].size >= 2) break;
-      const up = state.cfg.productionUpgrades[name];
-      marketLoop(state, (s) => s.enteloot >= up.enteloot + 400, 8);
-      buildProductionUpgrade(state, town, name);
-    }
-    for (const name of Object.keys(state.cfg.civicUpgrades)) {
-      if (state.remainingTicks() < 200) break;
+    if (state.townUpgrades[town.id].size >= 2) continue;
+    const names = matchingUpgradeNames(town, state.cfg).filter(n => !state.townUpgrades[town.id].has(n));
+    const name = names[0] || CHEAP_PRODUCTION.find(n => !state.townUpgrades[town.id].has(n));
+    if (!name) continue;
+    const up = state.cfg.productionUpgrades[name];
+    earnUntil(state, up.enteloot + 120);
+    buildProductionUpgrade(state, town, name);
+  }
+
+  const hubs = townsByEntelootDensity(state);
+  for (const name of CIVIC_ORDER) {
+    for (const town of hubs) {
+      if (state.remainingTicks() < 150) break;
+      tryUrgentUpkeep(state);
       const up = state.cfg.civicUpgrades[name];
-      marketLoop(state, (s) => s.enteloot >= up.enteloot + 300, 6);
+      if (!civicRequirementMet(state, town, up)) continue;
+      if (state.civicUnlocked[town.id].has(name)) continue;
+      earnUntil(state, up.enteloot + 250);
       buildCivicUpgrade(state, town, name);
     }
   }
-}
 
-function estimateRecipeValue(state, town, name, recipe) {
-  const price = town.itemRates && town.itemRates[name];
-  if (!price) return 0;
-  const raw = resolveRawCost(state.cfg, name, 1);
-  let inputValue = 0;
-  for (const [res, amt] of Object.entries(raw)) {
-    inputValue += (state.cfg.prices[res] ? state.cfg.prices[res].sell : 0) * amt;
-  }
-  return price - inputValue;
-}
-
-function pickBestCraft(state) {
-  let best = null, bestDensity = 0;
-  for (const town of state.cfg.towns) {
-    for (const [name, recipe] of Object.entries(state.cfg.craftedGoods)) {
-      const margin = estimateRecipeValue(state, town, name, recipe);
-      if (margin <= 0) continue;
-      const { ticks, toll } = pathMetrics(state, state.location, town.id);
-      if (ticks === Infinity) continue;
-      const cTicks = craftTicksFor(state, town, name);
-      const density = margin / Math.max(1, cTicks + effectiveCost(ticks, toll) * 0.05);
-      if (density > bestDensity) {
-        bestDensity = density;
-        best = { town, name, recipe, margin, cTicks };
-      }
+  for (const town of ordered) {
+    if (state.remainingTicks() < 120) break;
+    tryUrgentUpkeep(state);
+    for (const name of CHEAP_PRODUCTION) {
+      if (state.townUpgrades[town.id].has(name)) continue;
+      const up = state.cfg.productionUpgrades[name];
+      if (state.enteloot < up.enteloot + 80) earnUntil(state, up.enteloot + 80);
+      buildProductionUpgrade(state, town, name);
     }
   }
-  return best;
 }
 
-function generateCandidates(state) {
-  const cfg = state.cfg, candidates = [], here = state.location, remaining = state.remainingTicks();
-  if (remaining <= 0) return candidates;
-  const gatherWindow = Math.min(24, remaining);
-
-  const upkeepPlan = pickUpkeepTarget(state, false);
-  if (upkeepPlan) {
-    const valueScale = upkeepPlan.inWindow ? 1000 : 50;
-    candidates.push({
-      ticks: upkeepPlan.ticks,
-      value: upkeepPlan.bonus * valueScale,
-      apply(s) { executeUpkeep(s, upkeepPlan.town); }
-    });
-  }
-
-  for (const node of cfg.nodes) {
-    const nodeInfo = cfg.nodeTypes[node.type];
-    if (!nodeInfo) continue;
-    const { ticks: travelTicks, toll: travelToll } = pathMetrics(state, here, node.id);
-    if (travelTicks === Infinity || state.enteloot < travelToll) continue;
-    const perAction = gatherTicksPerAction(state, node.type);
-    if (travelTicks + perAction > remaining) continue;
-    const gathers = Math.max(1, Math.floor(Math.min(gatherWindow, remaining - travelTicks) / perAction));
-    if (gathers <= 0) continue;
-    const usableTicks = gathers * perAction;
-    const yld = yieldPerGather(state, node);
-    const qty = gathers * yld;
-    const sell = cfg.prices[nodeInfo.resource] ? cfg.prices[nodeInfo.resource].sell : 0;
-    candidates.push({
-      ticks: travelTicks + usableTicks, value: qty * sell - travelToll,
-      apply(s) {
-        if (travelTicks > 0) travelTo(s, node.id);
-        doGather(s, node, gathers);
+function greedyRollout(state) {
+  const hubs = townsByEntelootDensity(state);
+  for (let pass = 0; pass < 6; pass++) {
+    if (state.remainingTicks() < 120) break;
+    tryUrgentUpkeep(state);
+    convertStockpile(state);
+    for (const town of hubs) {
+      for (const name of CIVIC_ORDER) {
+        const up = state.cfg.civicUpgrades[name];
+        if (!civicRequirementMet(state, town, up)) continue;
+        if (state.civicUnlocked[town.id].has(name)) continue;
+        if (state.enteloot < up.enteloot + 80) earnUntil(state, up.enteloot + 80);
+        buildCivicUpgrade(state, town, name);
       }
-    });
-  }
-
-  const currentTown = cfg.towns.find(t => t.id === here);
-  if (currentTown) {
-    for (const [name, recipe] of Object.entries(cfg.craftedGoods)) {
-      const maxByStock = Math.min(...Object.entries(recipe.costs).map(([ing, amt]) => Math.floor((state.inventory[ing] || 0) / amt)));
-      if (maxByStock > 0) {
-        const perTicks = craftTicksFor(state, currentTown, name);
-        const batch = Math.min(maxByStock, Math.floor(remaining / perTicks));
-        if (batch > 0) {
-          const unitPrice = (currentTown.itemRates && currentTown.itemRates[name]) || 0;
-          const sellTicks = unitPrice ? cfg.transactionTicks : 0;
-          candidates.push({
-            ticks: batch * perTicks + sellTicks, value: batch * unitPrice,
-            apply(s) {
-              s.advanceTicks(batch * perTicks); s.consume(recipe.costs, batch); s.add(name, batch);
-              s.actions.push({ type: 'craft', item: name, quantity: batch });
-              if (unitPrice) sellItem(s, name, batch);
-            }
-          });
+      for (const name of matchingUpgradeNames(town, state.cfg)) {
+        if (!state.townUpgrades[town.id].has(name) && state.enteloot >= state.cfg.productionUpgrades[name].enteloot + 40) {
+          buildProductionUpgrade(state, town, name);
         }
       }
     }
   }
-
-  for (const [item, qty] of Object.entries(state.inventory)) {
-    if (qty <= 0) continue;
-    const dest = bestSellTown(state, item);
-    if (!dest) continue;
-    candidates.push({
-      ticks: dest.ticks + cfg.transactionTicks, value: qty * dest.price - dest.toll,
-      apply(s) { sellItem(s, item, s.inventory[item] || qty); }
-    });
-  }
-  return candidates;
-}
-
-function marketLoop(state, stopFn = null, maxCycles = 50) {
-  let cycles = 0;
-  while (state.remainingTicks() > 40 && cycles < maxCycles) {
-    if (stopFn && stopFn(state)) break;
-    cycles++;
-
-    if (tryUrgentUpkeep(state)) continue;
-
-    const craft = pickBestCraft(state);
-    if (craft && craft.margin >= 20) {
-      const batch = 6;
-      let ok = true;
-      for (const [ing, amt] of Object.entries(craft.recipe.costs)) {
-        const need = (state.inventory[ing] || 0) + amt * batch;
-        if (!ensureItem(state, ing, need, craft.town.id)) { ok = false; break; }
-      }
-      if (ok && travelTo(state, craft.town.id)) {
-        const ticks = craft.cTicks * batch;
-        if (ticks <= state.remainingTicks()) {
-          state.advanceTicks(ticks);
-          state.consume(craft.recipe.costs, batch);
-          state.add(craft.name, batch);
-          state.actions.push({ type: 'craft', item: craft.name, quantity: batch });
-          sellItem(state, craft.name, batch);
-          continue;
-        }
-      }
+  while (state.remainingTicks() > 60) {
+    const before = state.tick;
+    tryUrgentUpkeep(state);
+    if (!convertStockpile(state)) potteryLoop(state, 3);
+    if (state.tick === before) {
+      if (!tryUrgentUpkeep(state)) break;
     }
-
-    const candidates = generateCandidates(state).filter(c => c.ticks <= state.remainingTicks() && c.ticks > 0);
-    if (candidates.length === 0) break;
-    candidates.sort((a, b) => (b.value / b.ticks) - (a.value / a.ticks));
-    if (candidates[0].value <= 0) break;
-    candidates[0].apply(state);
   }
-  return state;
 }
 
-function greedyRollout(state, stopFn = null) {
-  return marketLoop(state, stopFn, 8000);
+function liquidate(state) {
+  tryUrgentUpkeep(state);
+  convertStockpile(state);
+  const order = ['pottery', 'roof-tiles', 'furniture', 'wooden-crafts', 'fish-n-chips', 'stew',
+    'wool-garments', 'stone-works', 'bread', 'ore', 'sheep', 'fish', 'clay', 'wood', 'stone', 'wheat'];
+  for (const item of order) {
+    const qty = Math.floor(state.inventory[item] || 0);
+    if (qty > 0 && state.remainingTicks() > 3) sellItem(state, item, qty);
+  }
 }
 
 function solve(cfg = gameConfig) {
   const cloned = JSON.parse(JSON.stringify(cfg));
   const state = new GameState(cloned, allPairsShortestPaths(cloned, false));
   toolRush(state);
-  tryUrgentUpkeep(state);
   infrastructureRush(state);
   greedyRollout(state);
   liquidate(state);
   return state;
 }
 
-module.exports = {
-  solve, gameConfig, GameState, allPairsShortestPaths, recomputePaths, toolRush, executeUpkeep
-};
+module.exports = { solve, gameConfig, GameState, allPairsShortestPaths, recomputePaths, toolRush, executeUpkeep };
