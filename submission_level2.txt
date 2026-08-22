@@ -2,162 +2,6 @@
   "actions": [
     {
       "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
       "destination": "Shurima"
     },
     {
@@ -185,36 +29,9 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N6"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
       "type": "craft",
       "item": "thatch",
       "quantity": 2
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
     },
     {
       "type": "travel",
@@ -229,6 +46,96 @@
       "upgrade": "farmhouse"
     },
     {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 41
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 24
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 12
+    },
+    {
+      "type": "sell",
+      "item": "clay",
+      "quantity": 6
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 15
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "stone-works",
+      "quantity": 8
+    },
+    {
+      "type": "sell",
+      "item": "stone-works",
+      "quantity": 8
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
       "type": "travel",
       "destination": "N11"
     },
@@ -261,19 +168,6 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "buy",
-      "item": "wheat",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
       "type": "craft",
       "item": "thatch",
       "quantity": 2
@@ -289,11 +183,6 @@
     {
       "type": "travel",
       "destination": "Shurima"
-    },
-    {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 9
     },
     {
       "type": "craft",
@@ -337,6 +226,11 @@
       "upgrade": "quarry"
     },
     {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 122
+    },
+    {
       "type": "travel",
       "destination": "N2"
     },
@@ -361,28 +255,17 @@
       "quantity": 3
     },
     {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
       "type": "travel",
       "destination": "N2"
     },
     {
       "type": "travel",
       "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N6"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "craft",
-      "item": "thatch",
-      "quantity": 2
     },
     {
       "type": "travel",
@@ -398,37 +281,6 @@
     },
     {
       "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
       "destination": "N2"
     },
     {
@@ -438,142 +290,6 @@
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -588,27 +304,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -622,29 +317,16 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
       "type": "craft",
-      "item": "rope",
+      "item": "fencing",
       "quantity": 2
     },
     {
       "type": "craft",
-      "item": "fencing",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -657,11 +339,13 @@
       "upgrade": "pier"
     },
     {
-      "type": "travel",
-      "destination": "N11"
+      "type": "sell",
+      "item": "fish",
+      "quantity": 249
     },
     {
-      "type": "gather"
+      "type": "travel",
+      "destination": "N11"
     },
     {
       "type": "gather"
@@ -704,33 +388,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -772,19 +429,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -814,15 +458,15 @@
     {
       "type": "travel",
       "destination": "Zaun"
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 2
     },
     {
       "type": "craft",
       "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -871,19 +515,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -907,11 +538,6 @@
       "type": "craft",
       "item": "fencing",
       "quantity": 2
-    },
-    {
-      "type": "buy",
-      "item": "wheat",
-      "quantity": 4
     },
     {
       "type": "craft",
@@ -942,9 +568,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
     },
@@ -974,17 +597,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -1018,19 +630,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -1052,15 +651,15 @@
     {
       "type": "travel",
       "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 2
     },
     {
       "type": "craft",
       "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -1071,70 +670,6 @@
     {
       "type": "build",
       "upgrade": "pier"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
     },
     {
       "type": "travel",
@@ -1159,11 +694,6 @@
       "quantity": 2
     },
     {
-      "type": "buy",
-      "item": "wheat",
-      "quantity": 4
-    },
-    {
       "type": "craft",
       "item": "thatch",
       "quantity": 2
@@ -1171,6 +701,11 @@
     {
       "type": "build",
       "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 362
     },
     {
       "type": "travel",
@@ -1213,19 +748,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -1251,11 +773,6 @@
       "quantity": 2
     },
     {
-      "type": "buy",
-      "item": "wheat",
-      "quantity": 4
-    },
-    {
       "type": "craft",
       "item": "thatch",
       "quantity": 2
@@ -1263,190 +780,6 @@
     {
       "type": "build",
       "upgrade": "fertilised-fields"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "craft",
@@ -1457,6 +790,10 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -1502,9 +839,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
     },
@@ -1530,11 +864,6 @@
       "quantity": 4
     },
     {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -1564,19 +893,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -1597,12 +913,12 @@
     },
     {
       "type": "craft",
-      "item": "rope",
+      "item": "fencing",
       "quantity": 2
     },
     {
       "type": "craft",
-      "item": "fencing",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -1638,9 +954,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
     },
@@ -1658,17 +971,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -1690,19 +992,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -1712,15 +1001,15 @@
     {
       "type": "travel",
       "destination": "Shurima"
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 2
     },
     {
       "type": "craft",
       "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -1748,9 +1037,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
     },
@@ -1760,27 +1046,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -1794,29 +1059,16 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
       "type": "craft",
-      "item": "rope",
+      "item": "fencing",
       "quantity": 2
     },
     {
       "type": "craft",
-      "item": "fencing",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -1860,6 +1112,317 @@
       "type": "gather"
     },
     {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 917
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
       "type": "gather"
     },
     {
@@ -1884,19 +1447,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
@@ -1922,19 +1472,6 @@
     },
     {
       "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
       "destination": "Bilgewater"
     },
     {
@@ -1951,12 +1488,12 @@
     },
     {
       "type": "craft",
-      "item": "rope",
+      "item": "fencing",
       "quantity": 2
     },
     {
       "type": "craft",
-      "item": "fencing",
+      "item": "rope",
       "quantity": 2
     },
     {
@@ -1974,37 +1511,6 @@
     },
     {
       "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
       "destination": "N2"
     },
     {
@@ -2014,142 +1520,6 @@
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -2176,42 +1546,51 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "buy",
-      "item": "stone",
+      "type": "craft",
+      "item": "mortar",
       "quantity": 3
     },
     {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 1
+    },
+    {
+      "type": "build",
+      "upgrade": "rec-center"
+    },
+    {
       "type": "travel",
-      "destination": "Ixtal"
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 4
     },
     {
       "type": "craft",
@@ -2224,316 +1603,26 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "Ionia"
+      "type": "craft",
+      "item": "rope",
+      "quantity": 1
     },
     {
-      "type": "buy",
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Noxus"
+    },
+    {
+      "type": "build",
+      "upgrade": "rec-center"
+    },
+    {
+      "type": "sell",
       "item": "sheep",
-      "quantity": 2
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 1
-    },
-    {
-      "type": "build",
-      "upgrade": "rec-center"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "craft",
-      "item": "planks",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 6
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "craft",
-      "item": "mortar",
-      "quantity": 3
-    },
-    {
-      "type": "craft",
-      "item": "bricks",
-      "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 1
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "build",
-      "upgrade": "rec-center"
+      "quantity": 808
     },
     {
       "type": "travel",
@@ -2575,46 +1664,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -2623,17 +1672,6 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
     },
     {
       "type": "craft",
@@ -2646,150 +1684,6 @@
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
       "destination": "Ionia"
     },
     {
@@ -2811,9 +1705,6 @@
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -2828,43 +1719,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 6
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -2875,28 +1729,13 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 1
     },
     {
       "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
+      "destination": "N2"
     },
     {
       "type": "travel",
@@ -2930,9 +1769,6 @@
       "type": "gather"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
     },
@@ -2958,46 +1794,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -3008,11 +1804,6 @@
       "quantity": 3
     },
     {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 2
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 1
@@ -3020,158 +1811,6 @@
     {
       "type": "build",
       "upgrade": "rec-center"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
     },
     {
       "type": "travel",
@@ -3217,36 +1856,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 3
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -3257,17 +1866,6 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 1
@@ -3275,6 +1873,11 @@
     {
       "type": "build",
       "upgrade": "rec-center"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 1224
     },
     {
       "type": "travel",
@@ -3287,9 +1890,6 @@
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -3332,62 +1932,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -3396,33 +1940,6 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
     },
     {
       "type": "craft",
@@ -3443,150 +1960,6 @@
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
       "destination": "Ionia"
     },
     {
@@ -3608,9 +1981,6 @@
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -3637,36 +2007,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -3675,25 +2015,6 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
     },
     {
       "type": "craft",
@@ -3736,43 +2057,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 6
-    },
-    {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -3781,27 +2065,6 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Noxus"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 2
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
     },
     {
       "type": "craft",
@@ -3814,182 +2077,7 @@
     },
     {
       "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "gather"
@@ -4036,70 +2124,6 @@
       "quantity": 4
     },
     {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
-      "type": "travel",
-      "destination": "Targon"
-    },
-    {
       "type": "craft",
       "item": "mortar",
       "quantity": 3
@@ -4108,41 +2132,6 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N1"
-    },
-    {
-      "type": "travel",
-      "destination": "Zaun"
-    },
-    {
-      "type": "travel",
-      "destination": "Targon"
     },
     {
       "type": "craft",
@@ -4167,175 +2156,7 @@
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
       "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -4352,35 +2173,9 @@
       "quantity": 5
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 9
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
       "type": "craft",
       "item": "stone-blocks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "buy",
-      "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
     },
     {
       "type": "craft",
@@ -4392,188 +2187,9 @@
       "upgrade": "fire-station"
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
+      "item": "stone",
+      "quantity": 980
     },
     {
       "type": "craft",
@@ -4586,9 +2202,13 @@
       "quantity": 5
     },
     {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
       "type": "buy",
       "item": "stone",
-      "quantity": 9
+      "quantity": 2
     },
     {
       "type": "craft",
@@ -4596,32 +2216,9 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
       "type": "craft",
       "item": "rope",
       "quantity": 2
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -4644,16 +2241,13 @@
       "upgrade": "fire-station"
     },
     {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 24
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 536
     },
     {
       "type": "travel",
       "destination": "N11"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "travel",
@@ -4678,116 +2272,6 @@
     {
       "type": "travel",
       "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "craft",
@@ -4800,25 +2284,33 @@
       "quantity": 5
     },
     {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 9
-    },
-    {
       "type": "craft",
       "item": "stone-blocks",
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "N14"
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
     },
     {
-      "type": "gather"
+      "type": "build",
+      "upgrade": "fire-station"
     },
     {
-      "type": "travel",
-      "destination": "Piltover"
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
     },
     {
       "type": "craft",
@@ -4846,184 +2338,9 @@
       "upgrade": "fire-station"
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
+      "item": "fish",
+      "quantity": 768
     },
     {
       "type": "travel",
@@ -5048,6 +2365,20 @@
       "quantity": 5
     },
     {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fire-station"
+    },
+    {
       "type": "travel",
       "destination": "Ixtal"
     },
@@ -5056,9 +2387,33 @@
       "destination": "Shurima"
     },
     {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 9
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fire-station"
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 1294
     },
     {
       "type": "travel",
@@ -5069,122 +2424,102 @@
       "destination": "Ionia"
     },
     {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
       "type": "craft",
       "item": "stone-blocks",
       "quantity": 3
     },
     {
-      "type": "buy",
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fire-station"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fire-station"
+    },
+    {
+      "type": "sell",
       "item": "sheep",
-      "quantity": 4
-    },
-    {
-      "type": "craft",
-      "item": "rope",
-      "quantity": 2
-    },
-    {
-      "type": "build",
-      "upgrade": "fire-station"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
+      "quantity": 200
     },
     {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
+      "item": "fish",
+      "quantity": 252
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -5193,75 +2528,6 @@
     {
       "type": "travel",
       "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "craft",
@@ -5274,25 +2540,9 @@
       "quantity": 5
     },
     {
-      "type": "buy",
-      "item": "stone",
-      "quantity": 9
-    },
-    {
       "type": "craft",
       "item": "stone-blocks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N14"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
     },
     {
       "type": "craft",
@@ -5304,84 +2554,22 @@
       "upgrade": "fire-station"
     },
     {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
+      "type": "sell",
+      "item": "clay",
+      "quantity": 239
     },
     {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
+      "item": "fish",
+      "quantity": 82
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "N13"
     },
     {
       "type": "travel",
@@ -5394,7 +2582,110 @@
       "type": "gather"
     },
     {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fire-station"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 88
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 94
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 92
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 122
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 16
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 14
+    },
+    {
+      "type": "sell",
+      "item": "clay",
+      "quantity": 11
+    },
+    {
+      "type": "buy",
+      "item": "wheat",
+      "quantity": 18
+    },
+    {
+      "type": "craft",
+      "item": "bread",
+      "quantity": 8
+    },
+    {
+      "type": "sell",
+      "item": "bread",
+      "quantity": 8
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N4"
     },
     {
       "type": "gather"
@@ -5409,81 +2700,6 @@
     {
       "type": "travel",
       "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
     },
     {
       "type": "travel",
@@ -5542,25 +2758,6 @@
       "type": "craft",
       "item": "planks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
     },
     {
       "type": "travel",
@@ -5607,194 +2804,9 @@
       "upgrade": "school"
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
+      "item": "fish",
+      "quantity": 270
     },
     {
       "type": "craft",
@@ -5805,6 +2817,10 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -5829,44 +2845,6 @@
       "type": "craft",
       "item": "planks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
     },
     {
       "type": "craft",
@@ -5886,145 +2864,27 @@
       "upgrade": "school"
     },
     {
-      "type": "buy",
-      "item": "clay",
-      "quantity": 24
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 208
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 124
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 114
     },
     {
       "type": "travel",
       "destination": "N11"
     },
     {
-      "type": "gather"
-    },
-    {
       "type": "travel",
       "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
     },
     {
       "type": "travel",
@@ -6117,14 +2977,15 @@
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
+      "destination": "Ionia"
     },
     {
       "type": "travel",
-      "destination": "N13"
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -6175,182 +3036,9 @@
       "upgrade": "school"
     },
     {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
+      "item": "fish",
+      "quantity": 292
     },
     {
       "type": "craft",
@@ -6361,6 +3049,18 @@
       "type": "craft",
       "item": "bricks",
       "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -6385,33 +3085,6 @@
       "type": "craft",
       "item": "planks",
       "quantity": 3
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
     },
     {
       "type": "travel",
@@ -6446,190 +3119,14 @@
       "upgrade": "school"
     },
     {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 240
     },
     {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
+      "item": "wheat",
+      "quantity": 322
     },
     {
       "type": "travel",
@@ -6702,56 +3199,6 @@
       "quantity": 3
     },
     {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
       "type": "craft",
       "item": "kiln-glass",
       "quantity": 2
@@ -6761,38 +3208,13 @@
       "upgrade": "school"
     },
     {
-      "type": "travel",
-      "destination": "Piltover"
+      "type": "sell",
+      "item": "fish",
+      "quantity": 322
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
+      "destination": "Ixtal"
     },
     {
       "type": "travel",
@@ -6842,25 +3264,6 @@
     },
     {
       "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
       "destination": "N2"
     },
     {
@@ -6896,190 +3299,14 @@
       "upgrade": "school"
     },
     {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "N7"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Demacia"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 192
     },
     {
       "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N11"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Bilgewater"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
-    },
-    {
-      "type": "travel",
-      "destination": "Ixtal"
-    },
-    {
-      "type": "travel",
-      "destination": "Ionia"
-    },
-    {
-      "type": "travel",
-      "destination": "Piltover"
-    },
-    {
-      "type": "craft",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "sell",
-      "item": "pottery",
-      "quantity": 6
-    },
-    {
-      "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "N13"
-    },
-    {
-      "type": "travel",
-      "destination": "N2"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "travel",
-      "destination": "Shurima"
+      "item": "fish",
+      "quantity": 188
     },
     {
       "type": "travel",
@@ -7193,14 +3420,15 @@
     },
     {
       "type": "travel",
-      "destination": "N4"
-    },
-    {
-      "type": "gather"
+      "destination": "Ionia"
     },
     {
       "type": "travel",
-      "destination": "N13"
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
     },
     {
       "type": "travel",
@@ -7261,32 +3489,4040 @@
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 11054
+      "quantity": 270
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 6
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "school"
     },
     {
       "type": "sell",
       "item": "sheep",
-      "quantity": 6489
+      "quantity": 224
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 6
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "school"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 284
     },
     {
       "type": "sell",
       "item": "stone",
-      "quantity": 3681
+      "quantity": 373
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 6
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 6
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "school"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 240
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 510
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Noxus"
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
     },
     {
       "type": "sell",
       "item": "wheat",
-      "quantity": 4378
+      "quantity": 598
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 336
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Freljord"
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 580
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 354
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 360
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 432
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 420
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 524
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 160
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 5
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 5
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "kiln-glass",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "library"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Noxus"
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Freljord"
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "farmhouse"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 1292
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Noxus"
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Freljord"
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "thatch",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "fertilised-fields"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 1020
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Noxus"
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Freljord"
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "woodlands"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "stone-blocks",
+      "quantity": 3
+    },
+    {
+      "type": "build",
+      "upgrade": "quarry"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "nets",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pier"
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 1900
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Freljord"
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Demacia"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "craft",
+      "item": "nets",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pier"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "mortar",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "bricks",
+      "quantity": 4
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "Targon"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 2
+    },
+    {
+      "type": "build",
+      "upgrade": "pottery-house"
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 1048
+    },
+    {
+      "type": "travel",
+      "destination": "Zaun"
+    },
+    {
+      "type": "travel",
+      "destination": "N1"
+    },
+    {
+      "type": "travel",
+      "destination": "Piltover"
+    },
+    {
+      "type": "travel",
+      "destination": "Ionia"
+    },
+    {
+      "type": "travel",
+      "destination": "Ixtal"
+    },
+    {
+      "type": "travel",
+      "destination": "Shurima"
+    },
+    {
+      "type": "travel",
+      "destination": "N2"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "planks",
+      "quantity": 4
+    },
+    {
+      "type": "craft",
+      "item": "rope",
+      "quantity": 2
+    },
+    {
+      "type": "travel",
+      "destination": "N11"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "travel",
+      "destination": "Bilgewater"
+    },
+    {
+      "type": "craft",
+      "item": "fencing",
+      "quantity": 2
+    },
+    {
+      "type": "sell",
+      "item": "fish",
+      "quantity": 1102
+    },
+    {
+      "type": "sell",
+      "item": "stone",
+      "quantity": 1362
+    },
+    {
+      "type": "sell",
+      "item": "wheat",
+      "quantity": 1568
     },
     {
       "type": "sell",
       "item": "clay",
-      "quantity": 1625
+      "quantity": 576
+    },
+    {
+      "type": "sell",
+      "item": "sheep",
+      "quantity": 60
     },
     {
       "type": "sell",
       "item": "wood",
-      "quantity": 106
+      "quantity": 4
     }
   ]
 }
