@@ -319,7 +319,7 @@ function generateCandidates(state) {
     const travelTicks = pathsFromHere.dist.get(node.id);
     const toll = pathsFromHere.toll.get(node.id) || 0;
     if (travelTicks === undefined) continue;
-    const gatherBudget = Math.min(20, remaining - travelTicks); // batch size cap for search speed
+    const gatherBudget = Math.min(100, remaining - travelTicks); // batch size cap for search speed
     if (gatherBudget < 2) continue;
     const usableTicks = gatherBudget - (gatherBudget % 2); // yields awarded per 2 ticks
     if (usableTicks < 2) continue;
@@ -354,21 +354,44 @@ function generateCandidates(state) {
   for (const [item] of Object.entries(state.inventory)) {
     const qty = state.inventory[item];
     if (qty <= 0) continue;
-    const price = cfg.prices[item] ? cfg.prices[item].sell : (cfg.craftedGoods[item] ? cfg.craftedGoods[item].sell[0] : null);
-    if (price === null || price === undefined) continue;
-    const ticks = cfg.transactionTicks;
-    if (ticks > remaining) continue;
-    candidates.push({
-      type: 'sell', item, qty, ticks, toll: 0,
-      value: qty * price,
-      apply(s) {
-        s.advanceTicks(ticks);
-        s.enteloot += qty * price;
-        s.inventory[item] -= qty;
-        s.actions.push({ type: "sell", item: item, quantity: qty });
-        s.log.push(`t=${s.tick}: sell ${qty} ${item} for ${qty * price} enteloot`);
-      },
-    });
+
+    // Raw resources have a global sell price. Crafted goods depend on the town.
+    const isRaw = cfg.prices[item] !== undefined;
+    const globalPrice = isRaw ? cfg.prices[item].sell : null;
+
+    // Evaluate selling this inventory at every available town
+    for (const town of cfg.towns) {
+      const price = isRaw ? globalPrice : (town.itemRates ? town.itemRates[item] : 0);
+      if (!price) continue;
+
+      const travelTicks = (here === town.id) ? 0 : (state.paths.get(here).dist.get(town.id) || Infinity);
+      const toll = (here === town.id) ? 0 : (state.paths.get(here).toll.get(town.id) || 0);
+      
+      const totalTicks = travelTicks + cfg.transactionTicks;
+      if (totalTicks > remaining || state.enteloot < toll) continue;
+
+      candidates.push({
+        type: 'sell', item, qty, ticks: totalTicks, toll,
+        value: qty * price,
+        apply(s) {
+          // 1. Travel to the town if we aren't already there
+          if (travelTicks > 0) {
+            s.advanceTicks(travelTicks);
+            s.enteloot -= toll;
+            s.location = town.id;
+            s.actions.push({ type: "travel", destination: town.id });
+          }
+          
+          // 2. Execute the sale
+          s.advanceTicks(cfg.transactionTicks);
+          s.enteloot += qty * price;
+          s.inventory[item] -= qty;
+          s.actions.push({ type: "sell", item: item, quantity: qty });
+          
+          s.log.push(`t=${s.tick}: travel->${town.id} & sell ${qty} ${item} for ${qty * price} enteloot`);
+        },
+      });
+    }
   }
 
   // --- CRAFT: craft one batch of each good/component we currently afford

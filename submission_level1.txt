@@ -35,9 +35,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -70,9 +95,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -105,79 +155,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -210,9 +198,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -245,9 +258,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -280,79 +318,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -385,9 +361,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -420,9 +421,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -455,79 +481,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -560,9 +524,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -595,9 +584,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -630,79 +644,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -735,9 +687,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -770,9 +747,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -805,79 +807,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -910,9 +850,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -945,9 +910,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -980,79 +970,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -1085,9 +1013,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1120,9 +1073,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1155,79 +1133,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -1260,9 +1176,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1295,9 +1236,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1330,79 +1296,17 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
+      "quantity": 350
+    },
+    {
+      "type": "travel",
+      "destination": "N3"
     },
     {
       "type": "gather"
@@ -1435,9 +1339,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1470,9 +1399,34 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
+    },
+    {
+      "type": "gather"
     },
     {
       "type": "gather"
@@ -1505,163 +1459,13 @@
       "type": "gather"
     },
     {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
+      "type": "travel",
+      "destination": "Piltover"
     },
     {
       "type": "sell",
       "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 70
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "gather"
-    },
-    {
-      "type": "sell",
-      "item": "fish",
-      "quantity": 21
+      "quantity": 350
     }
   ]
 }
