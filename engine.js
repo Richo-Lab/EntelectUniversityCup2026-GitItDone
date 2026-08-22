@@ -13,14 +13,19 @@ class Simulator {
     this.log = [];
   }
 
-  // Assumption 5 & 6: town production/Enteloot accrue on the global clock
-  // regardless of player location, and are auto-stored/accessible. We credit
-  // the delta since last credited, for every town, every time the clock moves.
   creditPassiveIncome() {
     const { state, world } = this;
     for (const town of Object.values(world.towns)) {
       for (const resource of Object.keys(town.production.resources || {})) {
-        const total = town.accumulatedResource(state.tick, resource);
+        let amount = town.production.resources[resource];
+        const hasDouble = town.upgrades.some((u) => {
+          const uDef = this.config.findUpgrade(u);
+          return uDef && uDef.effect && uDef.effect.type === 'production_double' && uDef.effect.resource === resource;
+        });
+        if (hasDouble) amount *= 2;
+
+        const cycles = Math.floor(state.tick / town.production.rate);
+        const total = cycles * amount;
         const key = `${town.name}:${resource}`;
         const claimed = state.claimedProduction[key] || 0;
         if (total > claimed) {
@@ -28,7 +33,29 @@ class Simulator {
           state.claimedProduction[key] = total;
         }
       }
-      const totalE = town.accumulatedEnteloot(state.tick);
+
+      // Enteloot passive generation
+      let entelootRate = town.enteloot.rate;
+      if (town.upgrades.includes('police-station')) {
+        entelootRate = Math.max(1, entelootRate - 2);
+      }
+
+      let pctBonus = 0;
+      for (const u of town.upgrades) {
+        const uDef = this.config.findUpgrade(u);
+        if (uDef && uDef.effect && uDef.effect.type === 'enteloot_amount_pct') {
+          pctBonus += uDef.effect.value;
+        }
+      }
+
+      let baseAmount = town.enteloot.amount * (1 + pctBonus);
+      if (state.upkeepTimers[town.name] && state.upkeepTimers[town.name] >= state.tick) {
+        baseAmount *= 2;
+      }
+      baseAmount = Math.floor(baseAmount);
+
+      const cyclesE = Math.floor(state.tick / entelootRate);
+      const totalE = cyclesE * baseAmount;
       const claimedE = state.claimedEnteloot[town.name] || 0;
       if (totalE > claimedE) {
         state.enteloot += totalE - claimedE;
@@ -37,19 +64,32 @@ class Simulator {
     }
   }
 
-  // Best-effort tick cost estimate BEFORE executing, so we can apply the
-  // total_ticks cutoff (Assumption 1) even for actions whose validity we
-  // haven't checked yet. If the action turns out invalid it only costs 1
-  // tick regardless, so estimates only matter for actions that could still
-  // legitimately run to completion.
   estimateTicks(action) {
     switch (action.type) {
       case 'travel': {
         const edge = this.world.findEdge(this.state.location, action.destination, action.fast);
-        return edge ? edge.weight : 1;
+        if (!edge) return 1;
+        return this.state.hasBoots ? Math.max(1, edge.weight - 1) : edge.weight;
       }
-      case 'gather':
-        return this.world.isNode(this.state.location) ? this.world.getNode(this.state.location).gatherTime : 1;
+      case 'gather': {
+        if (!this.world.isNode(this.state.location)) return 1;
+        const gTime = this.world.getNode(this.state.location).gatherTime;
+        return this.state.hasPickaxe ? Math.max(1, gTime - 1) : gTime;
+      }
+      case 'craft': {
+        if (!this.world.isTown(this.state.location)) return 1;
+        const town = this.world.getTown(this.state.location);
+        const craftable = this.config.getCraftable(action.item) || (this.config.TOOLS ? this.config.TOOLS[action.item] : null);
+        if (!craftable) return 1;
+        const baseTime = town.hasAffinity('crafting') ? 1 : 2;
+        return baseTime * action.quantity;
+      }
+      case 'build': {
+        const upgradeDef = this.config.findUpgrade(action.upgrade);
+        return upgradeDef ? (upgradeDef.build_time || 3) : 1;
+      }
+      case 'upkeep':
+        return 5;
       case 'buy':
       case 'sell':
       default:
@@ -59,14 +99,13 @@ class Simulator {
 
   run(parsedActions) {
     const totalTicks = this.level.run.total_ticks;
-    this.creditPassiveIncome(); // covers tick 0
+    this.creditPassiveIncome();
 
     for (let i = 0; i < parsedActions.length; i++) {
       const parsed = parsedActions[i];
 
-      if (this.state.tick >= totalTicks) break; // run already ended cleanly
+      if (this.state.tick >= totalTicks) break;
 
-      // Malformed / unrecognized entry -> invalid, 1 tick, per Assumption 4.
       if (!parsed.action) {
         const tickBefore = this.state.tick;
         this.state.tick = Math.min(this.state.tick + 1, totalTicks);
@@ -88,8 +127,6 @@ class Simulator {
       const tickBefore = this.state.tick;
       const projectedCost = this.estimateTicks(action);
 
-      // Assumption 1: if this action's tick cost would push past total_ticks,
-      // it does not execute - clock advances to total_ticks and the run ends.
       if (tickBefore + projectedCost > totalTicks) {
         this.state.tick = totalTicks;
         this.creditPassiveIncome();

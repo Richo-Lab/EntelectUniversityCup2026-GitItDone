@@ -30,9 +30,15 @@ class TravelAction {
     if (state.enteloot < toll) {
       return invalidResult('travel', 'insufficient enteloot for toll');
     }
+
+    let weight = edge.weight;
+    if (state.hasBoots) {
+      weight = Math.max(1, weight - 1);
+    }
+
     state.enteloot -= toll;
     state.location = this.destination;
-    return new ActionResult({ valid: true, type: 'travel', ticks: edge.weight, enteloot_delta: -toll });
+    return new ActionResult({ valid: true, type: 'travel', ticks: weight, enteloot_delta: -toll });
   }
 }
 
@@ -47,10 +53,16 @@ class GatherAction {
     }
     const node = world.getNode(state.location);
     state.inventory.add(node.resource, node.yield);
+
+    let gatherTicks = node.gatherTime;
+    if (state.hasPickaxe) {
+      gatherTicks = Math.max(1, gatherTicks - 1);
+    }
+
     return new ActionResult({
       valid: true,
       type: 'gather',
-      ticks: node.gatherTime,
+      ticks: gatherTicks,
       gained: { [node.resource]: node.yield },
     });
   }
@@ -116,17 +128,24 @@ class SellAction {
     if (!state.inventory.has(this.item, this.quantity)) {
       return invalidResult('sell', `not enough ${this.item} in inventory`);
     }
-    // Level 1: crafting is disabled, so only raw resources are sellable,
-    // at their fixed global sell price (item-rates only apply to crafted goods).
-    let sellPrice;
-    try {
-      sellPrice = config.getResource(this.item).sell_price;
-    } catch (e) {
-      return invalidResult('sell', `${this.item} is not a sellable resource at this level`);
+
+    const town = world.getTown(state.location);
+    let unitPrice = 0;
+
+    if (town.itemRates && this.item in town.itemRates) {
+      unitPrice = town.itemRates[this.item];
+    } else {
+      try {
+        unitPrice = config.getResource(this.item).sell_price;
+      } catch (e) {
+        return invalidResult('sell', `${this.item} cannot be sold at ${town.name}`);
+      }
     }
-    const total = sellPrice * this.quantity;
+
+    const total = unitPrice * this.quantity;
     state.inventory.remove(this.item, this.quantity);
     state.enteloot += total;
+
     return new ActionResult({
       valid: true,
       type: 'sell',
@@ -137,8 +156,148 @@ class SellAction {
   }
 }
 
-// Fields required on the raw JSON entry for each action type, per the spec's
-// action-fields table. Used for Assumption 4 (malformed entry -> invalid).
+class CraftAction {
+  constructor({ item, quantity }) {
+    this.type = 'craft';
+    this.item = item;
+    this.quantity = quantity;
+  }
+
+  execute(state, world, config) {
+    if (!Number.isInteger(this.quantity) || this.quantity <= 0) {
+      return invalidResult('craft', 'invalid quantity');
+    }
+    if (!world.isTown(state.location)) {
+      return invalidResult('craft', 'not currently at a town');
+    }
+
+    // Handle tool crafting
+    const toolDef = config.TOOLS ? config.TOOLS[this.item] : null;
+    const craftable = config.getCraftable(this.item) || toolDef;
+
+    if (!craftable) {
+      return invalidResult('craft', `unknown craftable item or tool: ${this.item}`);
+    }
+
+    if (toolDef) {
+      if (this.item === 'boots' && state.hasBoots) return invalidResult('craft', 'boots already crafted');
+      if (this.item === 'pickaxe' && state.hasPickaxe) return invalidResult('craft', 'pickaxe already crafted');
+    }
+
+    const totalInputs = {};
+    for (const [res, count] of Object.entries(craftable.inputs)) {
+      totalInputs[res] = count * this.quantity;
+    }
+
+    if (!state.inventory.hasAll(totalInputs)) {
+      return invalidResult('craft', 'insufficient materials for crafting');
+    }
+
+    const town = world.getTown(state.location);
+    const ticksPerItem = town.hasAffinity('crafting') ? 1 : 2;
+    const totalTicks = ticksPerItem * this.quantity;
+
+    state.inventory.removeAll(totalInputs);
+    
+    if (toolDef) {
+      if (this.item === 'boots') state.hasBoots = true;
+      if (this.item === 'pickaxe') state.hasPickaxe = true;
+      state.tools.add(this.item);
+    } else {
+      state.inventory.add(this.item, this.quantity);
+    }
+
+    return new ActionResult({
+      valid: true,
+      type: 'craft',
+      ticks: totalTicks,
+      spent: totalInputs,
+      gained: toolDef ? { [this.item]: 1 } : { [this.item]: this.quantity },
+    });
+  }
+}
+
+class BuildAction {
+  constructor({ upgrade }) {
+    this.type = 'build';
+    this.upgrade = upgrade;
+  }
+
+  execute(state, world, config) {
+    if (!world.isTown(state.location)) {
+      return invalidResult('build', 'not currently at a town');
+    }
+
+    const upgradeDef = config.findUpgrade(this.upgrade);
+    if (!upgradeDef) {
+      return invalidResult('build', `unknown upgrade: ${this.upgrade}`);
+    }
+
+    const town = world.getTown(state.location);
+    if (town.upgrades.includes(this.upgrade)) {
+      return invalidResult('build', `upgrade ${this.upgrade} already built in ${town.name}`);
+    }
+
+    const entelootCost = upgradeDef.enteloot_cost || upgradeDef.enteloot || 0;
+    if (state.enteloot < entelootCost) {
+      return invalidResult('build', 'insufficient enteloot');
+    }
+    if (!state.inventory.hasAll(upgradeDef.components || {})) {
+      return invalidResult('build', 'insufficient components');
+    }
+
+    if (upgradeDef.prerequisite) {
+      const { type, count, upgrade: reqUpgrade } = upgradeDef.prerequisite;
+      if (type === 'any_production_upgrades') {
+        const prodCount = town.upgrades.filter((u) => config.findUpgrade(u)?.category === 'production').length;
+        if (prodCount < count) {
+          return invalidResult('build', `prerequisite not met: needs ${count} production upgrade(s)`);
+        }
+      } else if (type === 'specific_upgrade') {
+        if (!town.upgrades.includes(reqUpgrade)) {
+          return invalidResult('build', `prerequisite not met: needs ${reqUpgrade}`);
+        }
+      }
+    }
+
+    state.enteloot -= entelootCost;
+    state.inventory.removeAll(upgradeDef.components || {});
+    town.upgrades.push(this.upgrade);
+
+    return new ActionResult({
+      valid: true,
+      type: 'build',
+      ticks: upgradeDef.build_time || 3,
+      enteloot_delta: -entelootCost,
+      spent: upgradeDef.components || {},
+    });
+  }
+}
+
+class UpkeepAction {
+  constructor() {
+    this.type = 'upkeep';
+  }
+
+  execute(state, world, config) {
+    if (!world.isTown(state.location)) {
+      return invalidResult('upkeep', 'not currently at a town');
+    }
+    const town = world.getTown(state.location);
+    let duration = 50;
+    if (town.upgrades.includes('fire-station')) {
+      duration = Math.floor(duration * 1.5); // 75 ticks
+    }
+    state.upkeepTimers[town.name] = state.tick + duration;
+
+    return new ActionResult({
+      valid: true,
+      type: 'upkeep',
+      ticks: 5,
+    });
+  }
+}
+
 const REQUIRED_FIELDS = {
   travel: ['destination'],
   gather: [],
@@ -149,8 +308,6 @@ const REQUIRED_FIELDS = {
   upkeep: [],
 };
 
-// Which level_unlocks feature name gates each action type (only entries that
-// need gating beyond level 1 are listed).
 const FEATURE_GATE = {
   craft: 'craft',
   build: 'build',
@@ -163,11 +320,6 @@ class ActionParser {
     this.levelNumber = levelNumber;
   }
 
-  /**
-   * Returns { action } on success, or { action: null, invalidReason } if the
-   * entry should be treated as an invalid action (per Assumption 4) -
-   * NOT a parse failure of the whole submission.
-   */
   parse(raw) {
     if (!raw || typeof raw !== 'object' || Array.isArray(raw) || typeof raw.type !== 'string') {
       return { action: null, invalidReason: 'malformed entry (missing/invalid type field)' };
@@ -214,9 +366,21 @@ class ActionParser {
         }
         return { action: new SellAction({ item: raw.item, quantity: raw.quantity }) };
 
-      // craft / build / upkeep: not part of Level 1, but the parser already
-      // rejects them via FEATURE_GATE above until a later module adds
-      // their Action classes here.
+      case 'craft':
+        if (typeof raw.item !== 'string' || typeof raw.quantity !== 'number') {
+          return { action: null, invalidReason: 'item must be a string and quantity a number' };
+        }
+        return { action: new CraftAction({ item: raw.item, quantity: raw.quantity }) };
+
+      case 'build':
+        if (typeof raw.upgrade !== 'string') {
+          return { action: null, invalidReason: 'upgrade must be a string' };
+        }
+        return { action: new BuildAction({ upgrade: raw.upgrade }) };
+
+      case 'upkeep':
+        return { action: new UpkeepAction() };
+
       default:
         return { action: null, invalidReason: `${type} action not yet implemented` };
     }
@@ -229,5 +393,8 @@ module.exports = {
   GatherAction,
   BuyAction,
   SellAction,
+  CraftAction,
+  BuildAction,
+  UpkeepAction,
   ActionParser,
 };

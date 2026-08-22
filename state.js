@@ -44,13 +44,12 @@ class PlayerState {
     this.enteloot = levelConfig.run.starting_enteloot;
     this.inventory = new Inventory();
     this.tools = new Set();
+    this.hasBoots = false;
+    this.hasPickaxe = false;
 
-    // Bookkeeping for passive income credited so far (Assumptions 5 & 6):
-    // production/enteloot accrue on the global clock regardless of where the
-    // player is, and are auto-stored/accessible. We track how much of each
-    // town's trickle has already been credited so we only add the delta.
-    this.claimedProduction = {}; // `${town}:${resource}` -> amount already credited
-    this.claimedEnteloot = {};   // town -> amount already credited
+    this.upkeepTimers = {}; // townName -> activeUntilTick
+    this.claimedProduction = {}; 
+    this.claimedEnteloot = {};   
   }
 }
 

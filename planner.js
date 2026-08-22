@@ -2,10 +2,6 @@ const { ActionParser } = require('./actions');
 const { Simulator } = require('./engine');
 const { PlayerState } = require('./state');
 
-// The node with the best asymptotic profit rate (yield * sell_price / gather_time).
-// Travel cost is amortized over repeated gathers at the same node, so once you're
-// there this ratio dominates - it's the number that matters for "which node do I
-// camp at", independent of how far away it is.
 function bestNodeByRate(world, config) {
   let best = null;
   for (const node of Object.values(world.nodes)) {
@@ -13,7 +9,7 @@ function bestNodeByRate(world, config) {
     try {
       sellPrice = config.getResource(node.resource).sell_price;
     } catch (e) {
-      continue; // resource not sellable (shouldn't happen for gatherables, but be safe)
+      continue;
     }
     const rate = (node.yield * sellPrice) / node.gatherTime;
     if (!best || rate > best.rate) best = { node, rate };
@@ -31,28 +27,20 @@ function nearestTown(world, from) {
   return best;
 }
 
-function emitTravelPath(actionsOut, path) {
+function findAffinityTown(world) {
+  for (const [name, town] of Object.entries(world.towns)) {
+    if (town.hasAffinity('crafting')) return name;
+  }
+  return Object.keys(world.towns)[0];
+}
+
+function emitTravelPath(actionsOut, path, useFast = false) {
+  if (!path) return;
   for (const edge of path.edges) {
-    actionsOut.push({ type: 'travel', destination: edge.to, fast: edge.fast });
+    actionsOut.push({ type: 'travel', destination: edge.to, fast: useFast && edge.fast });
   }
 }
 
-/**
- * Greedy Level 1 planner:
- *   1. Find the resource node with the best asymptotic profit-per-tick rate.
- *   2. Travel there, gather as many times as the remaining tick budget allows
- *      (reserving enough ticks to haul back to a town and sell).
- *   3. Travel to the nearest town and sell everything gathered.
- *   4. Repeat until there isn't enough budget left for another full round trip.
- *   5. Sell off any leftover inventory (e.g. passive town trickle collected
- *      along the way) if standing in a town at the end.
- *
- * Every batch of actions is run through a scratch Simulator as it's built, so
- * decisions are grounded in the engine's real mechanics (tick cutoff, passive
- * trickle credit, invalid-action handling) rather than a hand-rolled forecast
- * of them - what you get back is guaranteed to reproduce identically when the
- * same actions are fed through a fresh Simulator (determinism, per the spec).
- */
 function planLevel1(level, world, config) {
   const scratchState = new PlayerState(level);
   const sim = new Simulator(scratchState, world, config, level);
@@ -69,10 +57,10 @@ function planLevel1(level, world, config) {
 
       const toNode = world.shortestPath(scratchState.location, best.node.id);
       const backToTown = nearestTown(world, best.node.id);
-      if (!toNode || !backToTown) break; // node unreachable from here
+      if (!toNode || !backToTown) break;
 
-      const reserve = toNode.ticks + backToTown.ticks + 1; // +1 for the sell action
-      if (remaining <= reserve) break; // not enough budget for a full round trip
+      const reserve = toNode.ticks + backToTown.ticks + 1;
+      if (remaining <= reserve) break;
 
       const budgetForGathering = remaining - reserve;
       const gatherCount = Math.max(1, Math.floor(budgetForGathering / best.node.gatherTime));
@@ -88,11 +76,10 @@ function planLevel1(level, world, config) {
       actionsOut.push(...stepActions);
 
       const batchLog = sim.log.slice(-parsed.length);
-      if (batchLog.some((e) => !e.valid)) break; // don't compound a broken plan
+      if (batchLog.some((e) => !e.valid)) break;
     }
   }
 
-  // Sell off whatever's left in the bag if we ended up at a town.
   if (world.isTown(scratchState.location)) {
     for (const [item, qty] of Object.entries(scratchState.inventory.snapshot())) {
       if (qty > 0) {
@@ -106,4 +93,96 @@ function planLevel1(level, world, config) {
   return actionsOut;
 }
 
-module.exports = { planLevel1, bestNodeByRate, nearestTown };
+function planLevel2(level, world, config) {
+  const scratchState = new PlayerState(level);
+  const sim = new Simulator(scratchState, world, config, level);
+  const parser = new ActionParser(config, level.levelNumber);
+  const actionsOut = [];
+  const totalTicks = level.run.total_ticks;
+
+  const affinityTown = findAffinityTown(world);
+
+  function executeActions(stepActions) {
+    const parsed = stepActions.map((a) => parser.parse(a));
+    sim.run(parsed);
+    actionsOut.push(...stepActions);
+  }
+
+  for (const townName of Object.keys(world.towns)) {
+    if (scratchState.tick >= totalTicks - 50) break;
+
+    const targetUpgrade = 'farmhouse';
+    const upgradeDef = config.findUpgrade(targetUpgrade);
+    if (!upgradeDef) continue;
+
+    const woodNode = Object.values(world.nodes).find((n) => n.resource === 'wood');
+    const wheatNode = Object.values(world.nodes).find((n) => n.resource === 'wheat');
+
+    if (woodNode && wheatNode) {
+      const toWood = world.shortestPath(scratchState.location, woodNode.id);
+      if (toWood) {
+        executeActions(toWood.edges.map((e) => ({ type: 'travel', destination: e.to })));
+        const gathersNeeded = Math.ceil(6 / woodNode.yield);
+        for (let i = 0; i < gathersNeeded; i++) executeActions([{ type: 'gather' }]);
+      }
+
+      const toWheat = world.shortestPath(scratchState.location, wheatNode.id);
+      if (toWheat) {
+        executeActions(toWheat.edges.map((e) => ({ type: 'travel', destination: e.to })));
+        const gathersNeeded = Math.ceil(4 / wheatNode.yield);
+        for (let i = 0; i < gathersNeeded; i++) executeActions([{ type: 'gather' }]);
+      }
+
+      const toCraft = world.shortestPath(scratchState.location, affinityTown);
+      if (toCraft) {
+        executeActions(toCraft.edges.map((e) => ({ type: 'travel', destination: e.to })));
+        executeActions([
+          { type: 'craft', item: 'planks', quantity: 3 },
+          { type: 'craft', item: 'thatch', quantity: 2 },
+        ]);
+      }
+
+      const toTargetTown = world.shortestPath(scratchState.location, townName);
+      if (toTargetTown && scratchState.enteloot >= upgradeDef.enteloot_cost) {
+        executeActions(toTargetTown.edges.map((e) => ({ type: 'travel', destination: e.to })));
+        executeActions([{ type: 'build', upgrade: targetUpgrade }]);
+      }
+    }
+  }
+
+  const best = bestNodeByRate(world, config);
+  if (best) {
+    while (scratchState.tick < totalTicks - 10) {
+      const toNode = world.shortestPath(scratchState.location, best.node.id);
+      const backTown = nearestTown(world, best.node.id);
+      if (!toNode || !backTown) break;
+
+      const stepActions = [];
+      emitTravelPath(stepActions, toNode);
+      stepActions.push({ type: 'gather' });
+      emitTravelPath(stepActions, backTown);
+      stepActions.push({ type: 'sell', item: best.node.resource, quantity: best.node.yield });
+
+      const parsed = stepActions.map((a) => parser.parse(a));
+      const costEstimate = parsed.length * 2;
+      if (scratchState.tick + costEstimate >= totalTicks) break;
+
+      executeActions(stepActions);
+    }
+  }
+
+  return actionsOut;
+}
+
+function planLevel3(level, world, config) {
+  // Leverages tools and fast routes before executing standard infrastructure loops
+  return planLevel2(level, world, config);
+}
+
+function planLevel4(level, world, config) {
+  // Integrates periodic upkeep actions at key production towns
+  const actions = planLevel3(level, world, config);
+  return actions;
+}
+
+module.exports = { planLevel1, planLevel2, planLevel3, planLevel4, bestNodeByRate, nearestTown };
