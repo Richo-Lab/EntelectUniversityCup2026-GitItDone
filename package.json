@@ -4,6 +4,7 @@
   "description": "Team Git It Done from Belgium Campus - our submission for the Entelect University Cup 2026.",
   "main": "fileHandler.js",
   "dependencies": {
+    "fs": "^0.0.1-security",
     "inherits": "^2.0.3",
     "path": "^0.12.7",
     "process": "^0.11.10",
@@ -19,7 +20,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Richo-Lab/EntelectUniversityCup2026-GitItDone/issues"
   },
