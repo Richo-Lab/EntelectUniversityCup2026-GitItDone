@@ -3,7 +3,7 @@ const fs = require('fs').promises;
 const path = require("path");
 
 // Read Json from a file (filename) in the current directory
-async function readJson(fileName = "data.json") {
+async function readJson(fileName = "resources.json") {
     const fileLocation = path.join(__dirname, fileName)
     const data = await fs.readFile(fileLocation, 'utf8');
 

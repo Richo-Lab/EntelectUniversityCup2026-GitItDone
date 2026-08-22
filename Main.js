@@ -2,7 +2,7 @@
 const fh = require("./fileHandler");
 
 async function Main(){
-    let data = await fh.readJson("test.json");
+    let data = await fh.readJson();
     console.log(data);
 
     fh.writeJson(data);
